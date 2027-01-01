@@ -2578,9 +2578,8 @@ class MonitorRepository(
     }
 
     companion object {
-        // Replace with your GitHub repository raw URL for data/channels_delta.json after pushing.
         const val DEFAULT_DELTA_RAW_URL =
-            "https://raw.githubusercontent.com/<YOUR_GITHUB_USER>/<YOUR_REPO>/main/data/channels_delta.json"
+            "https://raw.githubusercontent.com/saidazekryty-netizen/asil/main/data/channels_delta.json"
 
         private val BUNDLED_LEGACY_ASSET_FILES = listOf(
             "youtube-channels-trial.json",
@@ -2600,7 +2599,8 @@ class MonitorRepository(
             "channels_arab_batch_9.json",
             "channels_tiagozip.json",
             "channels_arabic_religious_csv.json",
-            "channels_tiagozip_40k_verified.json"
+            "channels_tiagozip_40k_verified.json",
+            "channels_video821_verified.json"
         )
     }
 }
