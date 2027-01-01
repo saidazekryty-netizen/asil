@@ -1,0 +1,4508 @@
+[
+  {
+    "batch": 1,
+    "timestamp_utc": "2026-12-30T18:52:29.438379+00:00",
+    "queries_run": 16,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 182,
+    "duplicates_total": 90,
+    "duplicates_pct": 49.45,
+    "duplicate_breakdown": {
+      "existing_40816": 80,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 0,
+      "previous_new_rejected": 0,
+      "intra_batch": 10,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 92,
+    "rejected_reasons": {
+      "inactive_15_to_30d": 6,
+      "low_volume_lt4_in_30d": 6,
+      "rss_empty": 5,
+      "pakistani_or_foreign_keyword": 3,
+      "non_arab_urdu_persian_script": 3,
+      "non_islamic_low_signal": 1,
+      "non_arabic_latin_dominant": 1,
+      "inactive_gt_30d": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 66,
+    "cumulative_accepted": 66,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 63,
+      "United Arab Emirates": 1,
+      "Egypt": 1,
+      "Saudi Arabia": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 65,
+      "تحفيظ وتجويد": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UC8cU3O--JcWrKhsTqvVALTQ",
+        "name": "د. سامر سمارة | Dr. Samer Samarh",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-27",
+        "uploadsLast30Days": 10
+      },
+      {
+        "id": "UC3gMuNC9Uxhp4L-dea1YrxQ",
+        "name": "ورتِّل",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-20",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC3af4LW3g0mD7pz-DbS2nPA",
+        "name": "إبراهيم أصلان",
+        "country": "Yemen",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 9
+      },
+      {
+        "id": "UCKWbxa-sq4OK3fnhC1dfMvA",
+        "name": "Alshashi TV",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCX16uZoKvqQsHQsMgERrpbA",
+        "name": "القارئ فؤاد جمعة",
+        "country": "Morocco",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-27",
+        "uploadsLast30Days": 5
+      },
+      {
+        "id": "UC1UXBn4yZ1_LGF0Jys1pqqg",
+        "name": "الكتاب العزيز",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCdtcO5VNCp2XqWDQnfVhYIg",
+        "name": "قناة منوعات",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCxwFdSLJpYxgTOsjJNgEXfg",
+        "name": "Abduh Abd El-Radi",
+        "country": "Diaspora (France)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-25",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCgIwMEOV5ReYYXgN29YwWnA",
+        "name": "الشيخ محمود الطوبجي",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCfmtjaF4LUEDTPbwcTeo2ug",
+        "name": "HQA Sharjah | مجمع القرآن الكريم بالشارقة",
+        "country": "United Arab Emirates",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 2,
+    "elapsed_sec": 64.4,
+    "timestamp_utc": "2026-12-30T18:58:44.888715+00:00",
+    "queries_run": 34,
+    "search_429_queries": 0,
+    "rss_429_count": 0,
+    "about_429_count": 0,
+    "raw_candidates_seen": 367,
+    "duplicates_total": 206,
+    "duplicates_pct": 56.13,
+    "duplicate_breakdown": {
+      "existing_40816": 201,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 0,
+      "previous_new_rejected": 0,
+      "intra_batch": 5,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 161,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 24,
+      "inactive_15_to_30d": 15,
+      "low_volume_lt4_in_30d": 12,
+      "non_arabic_insufficient_text": 11,
+      "non_arab_urdu_persian_script": 5,
+      "non_arabic_latin_dominant": 3,
+      "inactive_gt_30d": 2,
+      "non_islamic_content": 2,
+      "non_arabic_foreign_script": 2
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 85,
+    "cumulative_accepted": 150,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 29,
+      "Saudi Arabia": 15,
+      "Egypt": 9,
+      "Morocco": 5,
+      "Algeria": 4,
+      "Bahrain": 4,
+      "Diaspora (France)": 4,
+      "Iraq": 3,
+      "Diaspora (United States)": 3,
+      "Yemen": 3,
+      "Kuwait": 2,
+      "Sudan": 1,
+      "Libya": 1,
+      "Diaspora (El Salvador)": 1,
+      "Diaspora (Germany)": 1
+    },
+    "batch_subcategories": {
+      "خطب الجمعة": 28,
+      "تلاوة القرآن": 22,
+      "دروس ومحاضرات دينية": 14,
+      "الحديث والسنة": 8,
+      "دعاء وأذكار ورقية": 8,
+      "الفقه والفتاوى": 2,
+      "تحفيظ وتجويد": 2,
+      "ابتهالات وأناشيد": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null
+  },
+  {
+    "batch": 3,
+    "elapsed_sec": 66.1,
+    "timestamp_utc": "2026-12-30T18:59:49.324674+00:00",
+    "queries_run": 34,
+    "search_429_queries": 0,
+    "rss_429_count": 0,
+    "about_429_count": 0,
+    "raw_candidates_seen": 326,
+    "duplicates_total": 161,
+    "duplicates_pct": 49.39,
+    "duplicate_breakdown": {
+      "existing_40816": 141,
+      "removed_pakistani": 1,
+      "previous_new_accepted": 10,
+      "previous_new_rejected": 5,
+      "intra_batch": 4,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 165,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 22,
+      "inactive_15_to_30d": 16,
+      "low_volume_lt4_in_30d": 8,
+      "inactive_gt_30d": 8,
+      "non_arabic_foreign_script": 6,
+      "pakistani_or_foreign_keyword": 5,
+      "non_arab_urdu_persian_script": 5,
+      "non_islamic_content": 2,
+      "non_arabic_latin_dominant": 2,
+      "rss_empty": 2,
+      "non_arabic_insufficient_text": 1,
+      "foreign_country:Montserrat": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 87,
+    "cumulative_accepted": 237,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 30,
+      "Saudi Arabia": 15,
+      "Egypt": 14,
+      "Morocco": 6,
+      "Syria": 3,
+      "Algeria": 3,
+      "Iraq": 3,
+      "Palestine": 2,
+      "Diaspora (United States)": 2,
+      "Diaspora (Australia)": 1,
+      "Lebanon": 1,
+      "Qatar": 1,
+      "Diaspora (Canada)": 1,
+      "Diaspora (Turkey)": 1,
+      "Yemen": 1,
+      "Jordan": 1,
+      "Kuwait": 1,
+      "United Arab Emirates": 1
+    },
+    "batch_subcategories": {
+      "خطب الجمعة": 28,
+      "تلاوة القرآن": 16,
+      "دروس ومحاضرات دينية": 15,
+      "دعاء وأذكار ورقية": 8,
+      "الحديث والسنة": 5,
+      "ابتهالات وأناشيد": 5,
+      "السيرة النبوية": 3,
+      "تحفيظ وتجويد": 2,
+      "تفسير القرآن": 2,
+      "الفقه والفتاوى": 2,
+      "العقيدة": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": "tools/arab_batch9/backups/channels_arab_batch_9_b003_20261230T185949Z.json"
+  },
+  {
+    "batch": 4,
+    "elapsed_sec": 68.1,
+    "timestamp_utc": "2026-12-30T19:00:55.456041+00:00",
+    "queries_run": 34,
+    "search_429_queries": 0,
+    "rss_429_count": 0,
+    "about_429_count": 0,
+    "raw_candidates_seen": 354,
+    "duplicates_total": 197,
+    "duplicates_pct": 55.65,
+    "duplicate_breakdown": {
+      "existing_40816": 174,
+      "removed_pakistani": 1,
+      "previous_new_accepted": 9,
+      "previous_new_rejected": 11,
+      "intra_batch": 2,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 157,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 28,
+      "inactive_15_to_30d": 11,
+      "non_arab_urdu_persian_script": 8,
+      "pakistani_or_foreign_keyword": 6,
+      "low_volume_lt4_in_30d": 6,
+      "non_arabic_insufficient_text": 2,
+      "non_arab_urdu_persian_desc": 2,
+      "inactive_gt_30d": 1,
+      "non_arabic_foreign_script": 1,
+      "non_arabic_latin_dominant": 1,
+      "non_islamic_content": 1,
+      "foreign_country:Indonesia": 1,
+      "foreign_country:Kenya": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 88,
+    "cumulative_accepted": 325,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 19,
+      "Egypt": 14,
+      "Saudi Arabia": 10,
+      "Morocco": 9,
+      "Diaspora (Germany)": 8,
+      "United Arab Emirates": 6,
+      "Iraq": 5,
+      "Yemen": 4,
+      "Diaspora (Turkey)": 3,
+      "Algeria": 2,
+      "Tunisia": 2,
+      "Diaspora (Belgium)": 1,
+      "Libya": 1,
+      "Palestine": 1,
+      "Oman": 1,
+      "Diaspora (United Kingdom)": 1,
+      "Syria": 1
+    },
+    "batch_subcategories": {
+      "خطب الجمعة": 25,
+      "تلاوة القرآن": 20,
+      "دروس ومحاضرات دينية": 18,
+      "الحديث والسنة": 7,
+      "تحفيظ وتجويد": 6,
+      "دعاء وأذكار ورقية": 5,
+      "السيرة النبوية": 4,
+      "ابتهالات وأناشيد": 1,
+      "الفقه والفتاوى": 1,
+      "تفسير القرآن": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null
+  },
+  {
+    "batch": 5,
+    "elapsed_sec": 58.6,
+    "timestamp_utc": "2026-12-30T19:02:03.533051+00:00",
+    "queries_run": 34,
+    "search_429_queries": 0,
+    "rss_429_count": 0,
+    "about_429_count": 0,
+    "raw_candidates_seen": 332,
+    "duplicates_total": 191,
+    "duplicates_pct": 57.53,
+    "duplicate_breakdown": {
+      "existing_40816": 156,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 12,
+      "previous_new_rejected": 22,
+      "intra_batch": 1,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 141,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 22,
+      "inactive_15_to_30d": 13,
+      "low_volume_lt4_in_30d": 12,
+      "non_arabic_insufficient_text": 9,
+      "non_arabic_foreign_script": 5,
+      "non_arab_urdu_persian_script": 5,
+      "pakistani_or_foreign_keyword": 4,
+      "non_arabic_latin_dominant": 1,
+      "non_islamic_content": 1,
+      "inactive_gt_30d": 1,
+      "pakistani_or_foreign_desc": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 67,
+    "cumulative_accepted": 392,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 26,
+      "Egypt": 10,
+      "Saudi Arabia": 7,
+      "Lebanon": 4,
+      "Diaspora (United States)": 3,
+      "Morocco": 3,
+      "Diaspora (Germany)": 2,
+      "Yemen": 2,
+      "Palestine": 1,
+      "Diaspora (Switzerland)": 1,
+      "Diaspora (United Kingdom)": 1,
+      "Diaspora (Denmark)": 1,
+      "Iraq": 1,
+      "Jordan": 1,
+      "Tunisia": 1,
+      "Kuwait": 1,
+      "Oman": 1,
+      "Diaspora (Italy)": 1
+    },
+    "batch_subcategories": {
+      "خطب الجمعة": 17,
+      "دروس ومحاضرات دينية": 14,
+      "تلاوة القرآن": 12,
+      "الفقه والفتاوى": 6,
+      "الحديث والسنة": 4,
+      "العقيدة": 4,
+      "دعاء وأذكار ورقية": 3,
+      "تفسير القرآن": 2,
+      "تحفيظ وتجويد": 2,
+      "ابتهالات وأناشيد": 2,
+      "السيرة النبوية": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null
+  },
+  {
+    "batch": 6,
+    "timestamp_utc": "2026-12-30T19:03:34.677000+00:00",
+    "queries_run": 45,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 417,
+    "duplicates_total": 249,
+    "duplicates_pct": 59.71,
+    "duplicate_breakdown": {
+      "existing_40816": 216,
+      "removed_pakistani": 1,
+      "previous_new_accepted": 7,
+      "previous_new_rejected": 11,
+      "intra_batch": 14,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 168,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 23,
+      "non_arabic_foreign_script": 20,
+      "inactive_gt_30d": 19,
+      "low_volume_lt4_in_30d": 10,
+      "non_arab_urdu_persian_script": 6,
+      "non_arabic_insufficient_text": 5,
+      "pakistani_or_foreign_keyword": 3,
+      "inactive_15_to_30d": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 81,
+    "cumulative_accepted": 473,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 37,
+      "Saudi Arabia": 24,
+      "Palestine": 5,
+      "Iraq": 4,
+      "Yemen": 4,
+      "Sudan": 2,
+      "Morocco": 2,
+      "Tunisia": 1,
+      "Egypt": 1,
+      "Syria": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 51,
+      "خطب الجمعة": 20,
+      "دروس ومحاضرات دينية": 8,
+      "الفقه والفتاوى": 1,
+      "دعاء وأذكار ورقية": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": "tools/arab_batch9/backups/channels_arab_batch_9_b006_20261230T190334Z.json",
+    "sample_accepted": [
+      {
+        "id": "UCnTIKDZ70_gx4uEcIrhD0vQ",
+        "name": "نور القرأن 114",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCNwjK_5PFxtR_x2TRNUTjkQ",
+        "name": "القارئ حسين محمد الركابي",
+        "country": "Iraq",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-24",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCU3l1O-ng35UpgJ5aJWNkJg",
+        "name": "المحبرون",
+        "country": "Sudan",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 5
+      },
+      {
+        "id": "UCdwd4vakTupSzLcXIdG8_gQ",
+        "name": "سامية عتيق",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCPzJPlbAeAAHmTqeD3igidg",
+        "name": "قصة ونص",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCuUhdUMML_OBPiSSLakx7hQ",
+        "name": "المقامات العراقية في القرآن الكريم",
+        "country": "Iraq",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-22",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCpR7VlxGR13N1372jz5SX3A",
+        "name": "أَهْلُ الْقُرْآنِ أَهْلُ اللَّهِ وَخَاصَّتُهُ",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCxjT01DGAMIXcNM1J8RQyKQ",
+        "name": "Melek Aissa Lâarousse مالك عيسى العروس",
+        "country": "Tunisia",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-27",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCaFVLbMDsxj2kH5wAHNNtqA",
+        "name": "أسْمَر - Asmr",
+        "country": "Sudan",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCEjicswTOV1GzDK1KotZjqg",
+        "name": "محراب الحرمين",
+        "country": "Saudi Arabia",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 7,
+    "timestamp_utc": "2026-12-30T19:12:11.792571+00:00",
+    "queries_run": 32,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 473,
+    "duplicates_total": 246,
+    "duplicates_pct": 52.01,
+    "duplicate_breakdown": {
+      "existing_40816": 222,
+      "removed_pakistani": 3,
+      "previous_new_accepted": 12,
+      "previous_new_rejected": 5,
+      "intra_batch": 4,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 227,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 33,
+      "inactive_gt_30d": 20,
+      "low_volume_lt4_in_30d": 14,
+      "non_arabic_insufficient_text": 11,
+      "inactive_15_to_30d": 9,
+      "pakistani_or_foreign_keyword": 8,
+      "non_arabic_foreign_script": 5,
+      "non_arab_urdu_persian_script": 5,
+      "non_arabic_latin_dominant": 3,
+      "non_islamic_content": 2
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 117,
+    "cumulative_accepted": 684,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 105,
+      "Saudi Arabia": 4,
+      "Bahrain": 2,
+      "Syria": 2,
+      "Libya": 2,
+      "Morocco": 1,
+      "Tunisia": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 46,
+      "تحفيظ وتجويد": 20,
+      "العقيدة": 15,
+      "خطب الجمعة": 10,
+      "الحديث والسنة": 8,
+      "الفقه والفتاوى": 6,
+      "دروس ومحاضرات دينية": 5,
+      "دعاء وأذكار ورقية": 3,
+      "السيرة النبوية": 2,
+      "تفسير القرآن": 2
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCdWPIOYrdNfpujDRy-cNC0Q",
+        "name": "قناة موكب العشاق المنامه - البحرين",
+        "country": "Bahrain",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 8
+      },
+      {
+        "id": "UCdoagVmZ-skZLBdww7IGsKQ",
+        "name": "Matam Madan مأتم مدن",
+        "country": "Bahrain",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-25",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCtCgh5cejj528cFaU1k76PQ",
+        "name": "masjed.altoblany",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCxZv8Bw3CVVdaONolAsT8cg",
+        "name": "مسجد الشيخ عزيز",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCZw97VB0DYVWRFixZ2OWHoA",
+        "name": "Masjed Alyateem",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-25",
+        "uploadsLast30Days": 8
+      },
+      {
+        "id": "UCQH-diZrgOLmecd6jrpOpcA",
+        "name": "سهيل محمد أبو بكر قرقوم",
+        "country": "Morocco",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 11
+      },
+      {
+        "id": "UCr-_lDu9sBYnS8SRBvtysGQ",
+        "name": "أبدال الشام سوريا",
+        "country": "Syria",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-27",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCtPLuc7XZEKQR2IPIDEHYZw",
+        "name": "أبدال الشام سوريا بديل",
+        "country": "Syria",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCeon34oGCrQll52VHaVaOrw",
+        "name": "صابر حمد مفتاح الفايدى -دوحة التلاوة والإنشاد",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 8
+      },
+      {
+        "id": "UCrRGLcqq6Q1JAE27YStTCqw",
+        "name": "Advice نصيحة",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-25",
+        "uploadsLast30Days": 12
+      }
+    ]
+  },
+  {
+    "batch": 8,
+    "timestamp_utc": "2026-12-30T19:13:56.024752+00:00",
+    "queries_run": 40,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 625,
+    "duplicates_total": 373,
+    "duplicates_pct": 59.68,
+    "duplicate_breakdown": {
+      "existing_40816": 330,
+      "removed_pakistani": 2,
+      "previous_new_accepted": 22,
+      "previous_new_rejected": 6,
+      "intra_batch": 13,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 252,
+    "rejected_reasons": {
+      "non_arab_urdu_persian_script": 8,
+      "non_islamic_low_signal": 8,
+      "pakistani_or_foreign_keyword": 8,
+      "inactive_gt_30d": 7,
+      "non_arabic_foreign_script": 6,
+      "low_volume_lt4_in_30d": 6,
+      "non_islamic_content": 4,
+      "inactive_15_to_30d": 2,
+      "non_arabic_insufficient_text": 1,
+      "rss_empty": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 201,
+    "cumulative_accepted": 885,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 179,
+      "Saudi Arabia": 5,
+      "Morocco": 4,
+      "Yemen": 3,
+      "Syria": 2,
+      "Mauritania": 2,
+      "Qatar": 1,
+      "Tunisia": 1,
+      "Palestine": 1,
+      "Egypt": 1,
+      "Iraq": 1,
+      "Algeria": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 59,
+      "دعاء وأذكار ورقية": 42,
+      "دروس ومحاضرات دينية": 38,
+      "الفقه والفتاوى": 20,
+      "الحديث والسنة": 16,
+      "السيرة النبوية": 10,
+      "خطب الجمعة": 9,
+      "العقيدة": 6,
+      "تفسير القرآن": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCec2hU_Y2QmKv8BGQhe4YZg",
+        "name": "قناة شذرات",
+        "country": "Saudi Arabia",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC9IRAauv7bFMt32r8jO6s_g",
+        "name": "مواعظ دينية",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCYwVAfMyenpB1loEyAo9o4A",
+        "name": "Islamisches Zentrum Essen -Alfaruq Moschee-",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCD4aCYt62Nw1pZRa8ZhEpqA",
+        "name": "مسجد عثمان بن عفان",
+        "country": "Unknown (Arab)",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCNomZUEe-sEvDD51HBhZnNA",
+        "name": "أكاديمية ياسر",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 9
+      },
+      {
+        "id": "UCUbYZSmQOiMSNCfx9Yq7X2A",
+        "name": "فيصل اتعبوت",
+        "country": "Unknown (Arab)",
+        "subcategory": "العقيدة",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 7
+      },
+      {
+        "id": "UCLP_iPlwjuM3pNj3b59p7kQ",
+        "name": "Saeed Murad",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 5
+      },
+      {
+        "id": "UCDud1l8rHijBBWlDhAzcu2A",
+        "name": "دروس حلقة عبدالله بن عباس …",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC_zg4jFzKa49YuLWqqLka3Q",
+        "name": "جمعية الدعوة والإرشاد بمحافظة بدر",
+        "country": "Saudi Arabia",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 10
+      },
+      {
+        "id": "UCO4aPxPhwC6p6-BNdMMAsqw",
+        "name": "محبو العربية",
+        "country": "Qatar",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-24",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 9,
+    "timestamp_utc": "2026-12-30T19:15:58.711092+00:00",
+    "queries_run": 40,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 473,
+    "duplicates_total": 252,
+    "duplicates_pct": 53.28,
+    "duplicate_breakdown": {
+      "existing_40816": 217,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 18,
+      "previous_new_rejected": 6,
+      "intra_batch": 11,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 221,
+    "rejected_reasons": {
+      "non_arab_urdu_persian_script": 31,
+      "non_islamic_low_signal": 17,
+      "pakistani_or_foreign_keyword": 8,
+      "non_arabic_foreign_script": 8,
+      "low_volume_lt4_in_30d": 6,
+      "non_arabic_insufficient_text": 4,
+      "inactive_gt_30d": 3,
+      "non_islamic_content": 2,
+      "rss_empty": 1,
+      "non_arabic_latin_dominant": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 140,
+    "cumulative_accepted": 1025,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 115,
+      "Egypt": 9,
+      "Saudi Arabia": 8,
+      "Morocco": 2,
+      "Sudan": 2,
+      "Mauritania": 1,
+      "Yemen": 1,
+      "Qatar": 1,
+      "Algeria": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 76,
+      "السيرة النبوية": 20,
+      "دروس ومحاضرات دينية": 11,
+      "الحديث والسنة": 10,
+      "ابتهالات وأناشيد": 7,
+      "الفقه والفتاوى": 6,
+      "دعاء وأذكار ورقية": 4,
+      "تفسير القرآن": 3,
+      "تحفيظ وتجويد": 1,
+      "العقيدة": 1,
+      "خطب الجمعة": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": "tools/arab_batch9/backups/channels_arab_batch_9_b009_20261230T191558Z.json",
+    "sample_accepted": [
+      {
+        "id": "UC_IHe4op6mXpooqeUdwMzhg",
+        "name": "Ahmad Ram",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCj2iKhaj5cQ0BJKIbdnV5WA",
+        "name": "مقرأة تراتيل إرفاد",
+        "country": "Unknown (Arab)",
+        "subcategory": "تحفيظ وتجويد",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 9
+      },
+      {
+        "id": "UCTgP0Foak5rJH_BGGUue_Ug",
+        "name": "قَبَس",
+        "country": "Unknown (Arab)",
+        "subcategory": "تفسير القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC0f7_655DChuSsSlfiBJb1A",
+        "name": "Qari_Moustafa_Mohamed",
+        "country": "Unknown (Arab)",
+        "subcategory": "تفسير القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCPNTlVzUU-S-VY-AttSlPWA",
+        "name": "الجليس الصالح",
+        "country": "Unknown (Arab)",
+        "subcategory": "تفسير القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCWORBKRwr3HUTWbAiS55iOQ",
+        "name": "قناة المقرئ | أبو أنس محمد بن عبد الفتاح",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCuhVJknW8PB2Y1rAHDx6sng",
+        "name": "قناة السنة",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCWTK2Gb8WcZW6Q9tWBmmBwA",
+        "name": "قناة الشيخ شعبان العودة",
+        "country": "Unknown (Arab)",
+        "subcategory": "العقيدة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCfvRRLuvoQy0XMnE5wLQfcQ",
+        "name": "محمد البرهومي",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 14
+      },
+      {
+        "id": "UCtrEb5BlzZW5i4GIV4a9lyw",
+        "name": "جمعية مرتقى العلمية",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 10,
+    "timestamp_utc": "2026-12-30T19:20:24.929697+00:00",
+    "queries_run": 38,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 341,
+    "duplicates_total": 196,
+    "duplicates_pct": 57.48,
+    "duplicate_breakdown": {
+      "existing_40816": 168,
+      "removed_pakistani": 1,
+      "previous_new_accepted": 14,
+      "previous_new_rejected": 3,
+      "intra_batch": 10,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 145,
+    "rejected_reasons": {
+      "inactive_15_to_30d": 6,
+      "non_islamic_low_signal": 5,
+      "low_volume_lt4_in_30d": 5,
+      "non_arabic_latin_dominant": 3,
+      "non_arabic_foreign_script": 3,
+      "pakistani_or_foreign_keyword": 2,
+      "non_arab_urdu_persian_script": 2,
+      "rss_empty": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 118,
+    "cumulative_accepted": 1143,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 106,
+      "Saudi Arabia": 4,
+      "Morocco": 2,
+      "Egypt": 2,
+      "Syria": 1,
+      "Algeria": 1,
+      "Tunisia": 1,
+      "Diaspora (Sweden)": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 113,
+      "دروس ومحاضرات دينية": 3,
+      "خطب الجمعة": 2
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UC-lRdDFDOqervbRst4Lz7DQ",
+        "name": "Tarik Swat",
+        "country": "Morocco",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCs9uY-3LelsK6HPnNLIp4pg",
+        "name": "عبد الجليل طيارة",
+        "country": "Syria",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCckRAIK3NO2fBHyBW2XLR6w",
+        "name": "Fatma Ebrahem",
+        "country": "Egypt",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-17",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCjBS90QH2_5T9FlRVU6Nw-w",
+        "name": "فاطمة للشروحات التقنية",
+        "country": "Algeria",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCLWcn4plms2SP3IeU0qSJBA",
+        "name": "اخبار المغرب اليوم | عاجل",
+        "country": "Morocco",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCZXqTyPh0oTeIshuCgOPskw",
+        "name": "مع القرآن الكريم - Holy Quran",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCzeiOa8Xr6GdAXqMJQ0yOCg",
+        "name": "AswatlAJannah",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 7
+      },
+      {
+        "id": "UCHfVfShH_K1r6R1ZjsAnrGA",
+        "name": "حكاية وموعظة",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCYD4F8r8BPoMU3giAau55sA",
+        "name": "نِوٌر آلَقُرآنِ",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCn3QvMnsqYhYTrThJb14QeQ",
+        "name": "Sfax com tn",
+        "country": "Tunisia",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 11,
+    "timestamp_utc": "2026-12-30T19:22:04.255928+00:00",
+    "queries_run": 42,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 838,
+    "duplicates_total": 540,
+    "duplicates_pct": 64.44,
+    "duplicate_breakdown": {
+      "existing_40816": 397,
+      "removed_pakistani": 4,
+      "previous_new_accepted": 76,
+      "previous_new_rejected": 8,
+      "intra_batch": 55,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 298,
+    "rejected_reasons": {
+      "inactive_15_to_30d": 14,
+      "low_volume_lt4_in_30d": 13,
+      "non_arab_urdu_persian_script": 12,
+      "pakistani_or_foreign_keyword": 4,
+      "non_islamic_low_signal": 3,
+      "non_arabic_foreign_script": 2,
+      "rss_empty": 2,
+      "non_arabic_insufficient_text": 1,
+      "non_arabic_latin_dominant": 1,
+      "inactive_gt_30d": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 245,
+    "cumulative_accepted": 1388,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 234,
+      "Saudi Arabia": 6,
+      "Egypt": 2,
+      "Palestine": 2,
+      "Morocco": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 237,
+      "دعاء وأذكار ورقية": 6,
+      "الحديث والسنة": 1,
+      "السيرة النبوية": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UC88OSE8rHyfO8P9FfydluJg",
+        "name": "​نسائم القرآن",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCZpNXa6WHPVaUHTbdbiT8RQ",
+        "name": "آيات بينات | Ayat Bayyinat",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCUe6QMEpJ6lLP8aIQK7XkFw",
+        "name": "آيات تُطمئن",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCm9evmZ3d1-RQo5kz9WNfuA",
+        "name": "الشيخ محمد العربي",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCZKJQQAOUjT_-DY7iRyUheg",
+        "name": "Ahmed Gamal",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCq4mEOXrynJZB5r7sRQAIKw",
+        "name": "🌙 نور القرآن مع سارة 🤍",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCv5TVmAxnvg5i3KL0Qv_DVA",
+        "name": "سكينة | تلاوات عبد الباسط عبد الصمد",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCMZNBH3y3yM_B9W-fmL4ufA",
+        "name": "سكينة Sakina",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCu93H3fOlyBxLmVUmALvpUQ",
+        "name": "آيات تطمئن القلوب",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 12
+      },
+      {
+        "id": "UC7mD2ZBf8k2UpycuLD0MpUQ",
+        "name": "​AyatClip",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 12,
+    "timestamp_utc": "2026-12-30T19:24:24.776704+00:00",
+    "queries_run": 42,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 612,
+    "duplicates_total": 364,
+    "duplicates_pct": 59.48,
+    "duplicate_breakdown": {
+      "existing_40816": 297,
+      "removed_pakistani": 1,
+      "previous_new_accepted": 42,
+      "previous_new_rejected": 15,
+      "intra_batch": 9,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 248,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 23,
+      "low_volume_lt4_in_30d": 15,
+      "inactive_15_to_30d": 15,
+      "non_arabic_foreign_script": 11,
+      "non_arab_urdu_persian_script": 9,
+      "non_arabic_insufficient_text": 7,
+      "non_arabic_latin_dominant": 5,
+      "inactive_gt_30d": 5,
+      "pakistani_or_foreign_keyword": 3,
+      "non_islamic_content": 3
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 152,
+    "cumulative_accepted": 1540,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 129,
+      "Saudi Arabia": 7,
+      "Egypt": 7,
+      "Iraq": 3,
+      "Algeria": 2,
+      "Palestine": 1,
+      "Diaspora (France)": 1,
+      "Morocco": 1,
+      "Lebanon": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 75,
+      "دروس ومحاضرات دينية": 20,
+      "العقيدة": 15,
+      "تفسير القرآن": 11,
+      "الفقه والفتاوى": 10,
+      "الحديث والسنة": 8,
+      "دعاء وأذكار ورقية": 6,
+      "خطب الجمعة": 4,
+      "تحفيظ وتجويد": 2,
+      "السيرة النبوية": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": "tools/arab_batch9/backups/channels_arab_batch_9_b012_20261230T192424Z.json",
+    "sample_accepted": [
+      {
+        "id": "UCNNEjs8yXeSfnRl8DIAFREA",
+        "name": "Den Algumer",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCRLk7tlUze_ZU-z7ZJDLsWg",
+        "name": "Ghait El",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCTpUEEvqLz25jo2aBmZyf6Q",
+        "name": "أنت قدّها ؟",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-22",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCFEjQq_XfBh_nF1Ngmf7Y1g",
+        "name": "أثر السكينة",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 11
+      },
+      {
+        "id": "UClNCFZ-bF4LOyiZenclZTTA",
+        "name": "قناة بدراء القرآنية",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCENA84zEDJKBlDG9HLyjNYQ",
+        "name": "الروح في راحة",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 6
+      },
+      {
+        "id": "UCjL-Wf-IzR27Ie4PAKN6kGg",
+        "name": "في رحاب الله",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC_tdQFBT04XNM8WQKpqSRhg",
+        "name": "نور القرآن | Quran Light",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-20",
+        "uploadsLast30Days": 13
+      },
+      {
+        "id": "UC4ER-ta6baceVIpV8EfgcNg",
+        "name": "الحكيمي",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 8
+      },
+      {
+        "id": "UCIIGIK4losq6w8jL4OMoc1g",
+        "name": "Quran Recitation | صوت مكة",
+        "country": "Saudi Arabia",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 8
+      }
+    ]
+  },
+  {
+    "batch": 13,
+    "timestamp_utc": "2026-12-30T19:26:37.234421+00:00",
+    "queries_run": 42,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 438,
+    "duplicates_total": 231,
+    "duplicates_pct": 52.74,
+    "duplicate_breakdown": {
+      "existing_40816": 187,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 25,
+      "previous_new_rejected": 16,
+      "intra_batch": 3,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 207,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 27,
+      "low_volume_lt4_in_30d": 20,
+      "inactive_gt_30d": 10,
+      "inactive_15_to_30d": 9,
+      "pakistani_or_foreign_keyword": 7,
+      "non_arab_urdu_persian_script": 6,
+      "non_arabic_insufficient_text": 6,
+      "non_arabic_latin_dominant": 2,
+      "non_islamic_content": 2,
+      "rss_empty": 1,
+      "non_arabic_foreign_script": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 116,
+    "cumulative_accepted": 1656,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 86,
+      "Syria": 8,
+      "Saudi Arabia": 7,
+      "Morocco": 3,
+      "Iraq": 3,
+      "Egypt": 2,
+      "Jordan": 2,
+      "Palestine": 2,
+      "Diaspora (Germany)": 1,
+      "Yemen": 1,
+      "Algeria": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 37,
+      "دروس ومحاضرات دينية": 29,
+      "الحديث والسنة": 14,
+      "السيرة النبوية": 14,
+      "دعاء وأذكار ورقية": 7,
+      "العقيدة": 3,
+      "الفقه والفتاوى": 3,
+      "تفسير القرآن": 3,
+      "خطب الجمعة": 3,
+      "ابتهالات وأناشيد": 3
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCWxgfsMa2S8AvaqmXssDiwg",
+        "name": "الشيخ سليمان العايدي",
+        "country": "Unknown (Arab)",
+        "subcategory": "العقيدة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCRvQ--IbHOcQ0E8RgTX5r9A",
+        "name": "كلام الأكابر",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCCHORifnyuvgjKhk10tN4Ug",
+        "name": "الأستاذ عبد المالك نوي",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCJ3hogZu23UDHdVIL2zknOA",
+        "name": "مكتبة الروضة للدعوة",
+        "country": "Unknown (Arab)",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCVx5-p2_2jbB-V6HmJ5954A",
+        "name": "دار الإمام السيوطي للحديث",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-18",
+        "uploadsLast30Days": 7
+      },
+      {
+        "id": "UCCoOTq6e4egB9KbNjENPyxw",
+        "name": "منارات العلم",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCACwNRfvhVXZyhblXPAtzYA",
+        "name": "القناة الرسمية للشيخ عمر حمرون",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 14
+      },
+      {
+        "id": "UCB5pWVUS8p2639KWlhvSDHg",
+        "name": "Masjid Alhidayah - ISBC",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 14
+      },
+      {
+        "id": "UCkza9dV5mdPbQZ48xlxiU3g",
+        "name": "فوائد ومواعظ",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-24",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC8LWq0CowZYs--Bz8t7A6Zw",
+        "name": "مسجد الصحابة - هامبورغ | Masjid Assahaba - Ham",
+        "country": "Diaspora (Germany)",
+        "subcategory": "السيرة النبوية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 14,
+    "timestamp_utc": "2026-12-30T19:28:46.198367+00:00",
+    "queries_run": 44,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 460,
+    "duplicates_total": 297,
+    "duplicates_pct": 64.57,
+    "duplicate_breakdown": {
+      "existing_40816": 238,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 27,
+      "previous_new_rejected": 22,
+      "intra_batch": 10,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 163,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 38,
+      "low_volume_lt4_in_30d": 10,
+      "non_arabic_insufficient_text": 7,
+      "inactive_15_to_30d": 5,
+      "non_arab_urdu_persian_script": 5,
+      "pakistani_or_foreign_keyword": 4,
+      "non_arabic_latin_dominant": 1,
+      "non_islamic_content": 1,
+      "inactive_gt_30d": 1,
+      "non_arabic_foreign_script": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 90,
+    "cumulative_accepted": 1746,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 52,
+      "Diaspora (United States)": 10,
+      "Mauritania": 4,
+      "Sudan": 4,
+      "Egypt": 4,
+      "Syria": 4,
+      "Saudi Arabia": 3,
+      "Yemen": 3,
+      "Lebanon": 2,
+      "Algeria": 1,
+      "Diaspora (Canada)": 1,
+      "Iraq": 1,
+      "Oman": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 26,
+      "دروس ومحاضرات دينية": 18,
+      "خطب الجمعة": 17,
+      "الحديث والسنة": 8,
+      "تفسير القرآن": 5,
+      "دعاء وأذكار ورقية": 5,
+      "تحفيظ وتجويد": 3,
+      "العقيدة": 3,
+      "الفقه والفتاوى": 2,
+      "السيرة النبوية": 2,
+      "ابتهالات وأناشيد": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCE9qThfibpYme3wSKJVl1xQ",
+        "name": "دروب الإيمان",
+        "country": "Mauritania",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-27",
+        "uploadsLast30Days": 5
+      },
+      {
+        "id": "UCAGKpo0dMsPoTvwte6rC1CA",
+        "name": "عُـمَر",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCrXn3rpSgkr2k5bLRaUtK1Q",
+        "name": "مركز الإمام مالك بن أنس للعلوم الشرعية",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-27",
+        "uploadsLast30Days": 6
+      },
+      {
+        "id": "UCY72Br053_49Ue41YY12HFw",
+        "name": "معراج الوعي",
+        "country": "Saudi Arabia",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC__lLP5B44VtbrkJgaGX7Fg",
+        "name": "رسالة نور",
+        "country": "Unknown (Arab)",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCf4QrBHwC7RSbBGt9zHRgLA",
+        "name": "قصة كتاب",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCHPik20Hoo3Dz7_SLgbaTBA",
+        "name": "فَبَشِّرناهُ",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCmbEdRFM9Db2SKuzbnpnr5w",
+        "name": "بودكاست السودان ٣٦٠",
+        "country": "Sudan",
+        "subcategory": "تحفيظ وتجويد",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC_0bSAd8Ipn0yJx9_Q8fkTQ",
+        "name": "أنقد نفسك An9id Nafsak",
+        "country": "Unknown (Arab)",
+        "subcategory": "السيرة النبوية",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 6
+      },
+      {
+        "id": "UCy2jjwL390S6Wrhe0qQCw5g",
+        "name": "نظام أهل القرآن",
+        "country": "Algeria",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-17",
+        "uploadsLast30Days": 8
+      }
+    ]
+  },
+  {
+    "batch": 15,
+    "timestamp_utc": "2026-12-30T19:30:55.273792+00:00",
+    "queries_run": 46,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 406,
+    "duplicates_total": 266,
+    "duplicates_pct": 65.52,
+    "duplicate_breakdown": {
+      "existing_40816": 205,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 37,
+      "previous_new_rejected": 24,
+      "intra_batch": 0,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 140,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 29,
+      "inactive_15_to_30d": 11,
+      "low_volume_lt4_in_30d": 9,
+      "non_arab_urdu_persian_script": 8,
+      "non_arabic_insufficient_text": 4,
+      "pakistani_or_foreign_keyword": 2,
+      "non_islamic_content": 1,
+      "inactive_gt_30d": 1,
+      "non_arabic_latin_dominant": 1,
+      "non_arabic_foreign_script": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 73,
+    "cumulative_accepted": 1819,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 35,
+      "Saudi Arabia": 14,
+      "Egypt": 5,
+      "Diaspora (Canada)": 4,
+      "Morocco": 3,
+      "Yemen": 3,
+      "Iraq": 2,
+      "Syria": 1,
+      "Oman": 1,
+      "Lebanon": 1,
+      "Kuwait": 1,
+      "Sudan": 1,
+      "Libya": 1,
+      "Palestine": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 25,
+      "دروس ومحاضرات دينية": 17,
+      "الحديث والسنة": 9,
+      "تفسير القرآن": 7,
+      "خطب الجمعة": 7,
+      "الفقه والفتاوى": 3,
+      "السيرة النبوية": 2,
+      "دعاء وأذكار ورقية": 2,
+      "تحفيظ وتجويد": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": "tools/arab_batch9/backups/channels_arab_batch_9_b015_20261230T193055Z.json",
+    "sample_accepted": [
+      {
+        "id": "UCEm7tJ6OiECGTt5d2uSySWQ",
+        "name": "أثر",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCwoiKw0SgMvjL9o8_cA5gcA",
+        "name": "MeDo",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-19",
+        "uploadsLast30Days": 5
+      },
+      {
+        "id": "UCrYXJrNfvpCO-44uuBgTtdw",
+        "name": "منصة نابغة التعليمية | Nabiga Educational Platform",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-20",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCtnkYJZGV-S0qJimY-d9fiw",
+        "name": "بلاغة القرآن الكريم",
+        "country": "Unknown (Arab)",
+        "subcategory": "تفسير القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCcnFmusLDV9iUkQ3imY9BXg",
+        "name": "Sheikh Ewas تدبر القرآن للشيخ عويس",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-18",
+        "uploadsLast30Days": 6
+      },
+      {
+        "id": "UCwMB4erYBHHrLZKonLz8wjQ",
+        "name": "على هدي القرآن والسنة",
+        "country": "Saudi Arabia",
+        "subcategory": "تفسير القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC4xBFafsHePmraf8c9D77qw",
+        "name": "د. شعبان محمد عطية",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCsxOW8eO4T7u5anN4VBtHCQ",
+        "name": "الشيخ أحمد بن عبدالتواب آل صالح",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-22",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCPejSNnzk9R1q8kIy4fME3Q",
+        "name": "muslim",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC01tmsC8hObG0dD12rFpkMQ",
+        "name": "Anwar ul Qirat أنوار القراءات",
+        "country": "Saudi Arabia",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 16,
+    "timestamp_utc": "2026-12-30T19:33:15.926879+00:00",
+    "queries_run": 55,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 502,
+    "duplicates_total": 304,
+    "duplicates_pct": 60.56,
+    "duplicate_breakdown": {
+      "existing_40816": 221,
+      "removed_pakistani": 1,
+      "previous_new_accepted": 36,
+      "previous_new_rejected": 38,
+      "intra_batch": 8,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 198,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 41,
+      "inactive_15_to_30d": 18,
+      "low_volume_lt4_in_30d": 15,
+      "non_arab_urdu_persian_script": 7,
+      "pakistani_or_foreign_keyword": 7,
+      "non_islamic_content": 4,
+      "non_arabic_foreign_script": 4,
+      "non_arabic_insufficient_text": 4,
+      "non_arabic_latin_dominant": 2,
+      "inactive_gt_30d": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 95,
+    "cumulative_accepted": 1914,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 51,
+      "Saudi Arabia": 14,
+      "Syria": 5,
+      "Yemen": 5,
+      "Algeria": 4,
+      "Bahrain": 3,
+      "Sudan": 2,
+      "Mauritania": 2,
+      "Palestine": 1,
+      "Tunisia": 1,
+      "Egypt": 1,
+      "Diaspora (Canada)": 1,
+      "Morocco": 1,
+      "Jordan": 1,
+      "Oman": 1,
+      "Diaspora (Germany)": 1,
+      "Iraq": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 26,
+      "دروس ومحاضرات دينية": 19,
+      "خطب الجمعة": 14,
+      "تفسير القرآن": 9,
+      "الحديث والسنة": 8,
+      "ابتهالات وأناشيد": 5,
+      "الفقه والفتاوى": 5,
+      "دعاء وأذكار ورقية": 4,
+      "السيرة النبوية": 3,
+      "تحفيظ وتجويد": 2
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCfG6Ov29EtqrrdEdBT9Toqg",
+        "name": "الجزائر قارة",
+        "country": "Algeria",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCTd5hnIiYDKMD-dE0tt3slA",
+        "name": "محبوبة الجزائريين",
+        "country": "Algeria",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC8eFjAmIUnLKLnfJZFPz6QQ",
+        "name": "محمد غنايم",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 5
+      },
+      {
+        "id": "UC_o-e6pLt_JOCzkxihl1oGg",
+        "name": "ملعب الرياضه",
+        "country": "Algeria",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCu6DDJ6uRSQ_A42o9MITESg",
+        "name": "مداح الحبيب ﷺ 🤍",
+        "country": "Syria",
+        "subcategory": "ابتهالات وأناشيد",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 11
+      },
+      {
+        "id": "UCloYqNPL096rgl20vE9nzBA",
+        "name": "Shawqqur Ruh - شَوْقُ الرُّوح",
+        "country": "Unknown (Arab)",
+        "subcategory": "ابتهالات وأناشيد",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 10
+      },
+      {
+        "id": "UCdA6IAcdkTHj1Y-MDZfIopA",
+        "name": "Noor Melody",
+        "country": "Unknown (Arab)",
+        "subcategory": "ابتهالات وأناشيد",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 14
+      },
+      {
+        "id": "UCl9elhCszV7KNooOmCzkXHA",
+        "name": "روائع العسلي",
+        "country": "Palestine",
+        "subcategory": "ابتهالات وأناشيد",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCtu9Ri8GDDP0ih_LHHPmOEA",
+        "name": "علاء الدين الإسناوي Alaa Al-Din Alesnawy",
+        "country": "Unknown (Arab)",
+        "subcategory": "ابتهالات وأناشيد",
+        "lastUploadDate": "2026-12-20",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCdCKOLYT-n9p0Qey7Txq38A",
+        "name": "Hamza Saleh حمزة صالح",
+        "country": "Syria",
+        "subcategory": "تحفيظ وتجويد",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 17,
+    "timestamp_utc": "2026-12-30T19:35:12.721788+00:00",
+    "queries_run": 55,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 572,
+    "duplicates_total": 391,
+    "duplicates_pct": 68.36,
+    "duplicate_breakdown": {
+      "existing_40816": 311,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 52,
+      "previous_new_rejected": 25,
+      "intra_batch": 3,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 181,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 41,
+      "low_volume_lt4_in_30d": 19,
+      "inactive_15_to_30d": 19,
+      "non_arab_urdu_persian_script": 8,
+      "non_arabic_insufficient_text": 7,
+      "inactive_gt_30d": 5,
+      "pakistani_or_foreign_keyword": 5,
+      "non_arabic_foreign_script": 4,
+      "non_islamic_content": 2,
+      "non_arabic_latin_dominant": 2,
+      "rss_empty": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 68,
+    "cumulative_accepted": 1982,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 41,
+      "Saudi Arabia": 9,
+      "Egypt": 4,
+      "Morocco": 3,
+      "United Arab Emirates": 3,
+      "Sudan": 2,
+      "Yemen": 2,
+      "Diaspora (Sweden)": 1,
+      "Kuwait": 1,
+      "Iraq": 1,
+      "Palestine": 1
+    },
+    "batch_subcategories": {
+      "دروس ومحاضرات دينية": 25,
+      "الحديث والسنة": 16,
+      "تلاوة القرآن": 15,
+      "خطب الجمعة": 3,
+      "الفقه والفتاوى": 3,
+      "تحفيظ وتجويد": 3,
+      "دعاء وأذكار ورقية": 2,
+      "ابتهالات وأناشيد": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCVhgGoCdtB-_bxe-biQ2HIg",
+        "name": "مركز مسار الدولي _ المستشار خالد القاضي",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-23",
+        "uploadsLast30Days": 6
+      },
+      {
+        "id": "UCLIy5izWlsF6tBkQb5w1MfQ",
+        "name": "مِداد",
+        "country": "Saudi Arabia",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC5FIjm8wrTkiFity4EC4rNA",
+        "name": "عقول للتنمية المهنية",
+        "country": "Saudi Arabia",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCDYAcMtONfrLKFBxgMC9vnQ",
+        "name": "محمد السويد",
+        "country": "Diaspora (Sweden)",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCEsdHE1gwQVZdSrPZQyPO4g",
+        "name": "MD ADAM",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC8FZ3X4aZMJWjZZYKHkVxbw",
+        "name": "🕋تسجيل الحرمين الشرفين🕋",
+        "country": "Morocco",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCqf0IQmvPwqqWKBM-HGUahA",
+        "name": "حسن علو",
+        "country": "Morocco",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-27",
+        "uploadsLast30Days": 9
+      },
+      {
+        "id": "UCU0TtY5Tk8no3-DOKOloDUg",
+        "name": "مثير للجدل 2 Muthir Liljadal",
+        "country": "Egypt",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCw1ZbXBNZznjwS9ifcErfvA",
+        "name": "Adel Asaid",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-17",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCTmS38DD4vtZqnwFjoC11aA",
+        "name": "بين عالمين",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 18,
+    "timestamp_utc": "2026-12-30T19:37:07.947883+00:00",
+    "queries_run": 58,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 520,
+    "duplicates_total": 349,
+    "duplicates_pct": 67.12,
+    "duplicate_breakdown": {
+      "existing_40816": 247,
+      "removed_pakistani": 1,
+      "previous_new_accepted": 62,
+      "previous_new_rejected": 32,
+      "intra_batch": 7,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 171,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 45,
+      "inactive_15_to_30d": 14,
+      "low_volume_lt4_in_30d": 9,
+      "non_arabic_insufficient_text": 7,
+      "non_arab_urdu_persian_script": 5,
+      "inactive_gt_30d": 4,
+      "non_arabic_latin_dominant": 2,
+      "non_islamic_content": 2,
+      "pakistani_or_foreign_keyword": 2,
+      "rss_empty": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 80,
+    "cumulative_accepted": 2062,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 48,
+      "Egypt": 15,
+      "Diaspora (Netherlands)": 4,
+      "Morocco": 3,
+      "Saudi Arabia": 2,
+      "Bahrain": 2,
+      "Tunisia": 2,
+      "Iraq": 1,
+      "Libya": 1,
+      "Palestine": 1,
+      "Yemen": 1
+    },
+    "batch_subcategories": {
+      "الحديث والسنة": 19,
+      "تلاوة القرآن": 17,
+      "دروس ومحاضرات دينية": 16,
+      "خطب الجمعة": 13,
+      "تحفيظ وتجويد": 5,
+      "ابتهالات وأناشيد": 4,
+      "الفقه والفتاوى": 3,
+      "تفسير القرآن": 2,
+      "دعاء وأذكار ورقية": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": "tools/arab_batch9/backups/channels_arab_batch_9_b018_20261230T193707Z.json",
+    "sample_accepted": [
+      {
+        "id": "UCta0mWkjUI5vhIXudFTxTww",
+        "name": "Anas SARMINI | أنس سرميني",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-25",
+        "uploadsLast30Days": 8
+      },
+      {
+        "id": "UCtYrk1f4z5x77EKDVkr5TNA",
+        "name": "الشَّيخ أ.د سُلَيْمَانُ الغُصْن",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCaul4aOd_QLZCtZwq0RFxXQ",
+        "name": "الهدى",
+        "country": "Unknown (Arab)",
+        "subcategory": "تفسير القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCmdcR0zIKb_IyBBFdDLHN0w",
+        "name": "قناة الأستاذ الدكتور محمد بن زين العابدين رستم",
+        "country": "Unknown (Arab)",
+        "subcategory": "تحفيظ وتجويد",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 7
+      },
+      {
+        "id": "UCjTMKi-jMIbTcF7cK6tBKzg",
+        "name": "دروس و خطب الدكـتـور ياسـر عزيـزة",
+        "country": "Unknown (Arab)",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 7
+      },
+      {
+        "id": "UCegP1f77z4F1Ed7O7eJzDlg",
+        "name": "قناة الدكتور يوسف خطار محمد",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC8Ztcb0WIqtdxEbV2qUBw7Q",
+        "name": "#ترندات اليوم",
+        "country": "Egypt",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCgnr0PZz9qOGXR2xCRkoHng",
+        "name": "منتدى حمدى بيومى الاسلامى",
+        "country": "Egypt",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC7H5glWej2VEjP56Xar6QxA",
+        "name": "مدحناه madhna",
+        "country": "Unknown (Arab)",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCVdUerfR3EoUVYj1_EYZxVA",
+        "name": "الدكتور محمد مكي مسجد الصحابه مدينه نصر",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 4
+      }
+    ]
+  },
+  {
+    "batch": 19,
+    "timestamp_utc": "2026-12-30T19:39:07.875741+00:00",
+    "queries_run": 58,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 573,
+    "duplicates_total": 354,
+    "duplicates_pct": 61.78,
+    "duplicate_breakdown": {
+      "existing_40816": 267,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 44,
+      "previous_new_rejected": 37,
+      "intra_batch": 6,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 219,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 30,
+      "non_arabic_foreign_script": 25,
+      "inactive_15_to_30d": 19,
+      "low_volume_lt4_in_30d": 14,
+      "non_arabic_insufficient_text": 12,
+      "pakistani_or_foreign_keyword": 5,
+      "non_arab_urdu_persian_script": 4,
+      "inactive_gt_30d": 2,
+      "non_islamic_content": 2,
+      "rss_empty": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 105,
+    "cumulative_accepted": 2167,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 64,
+      "Egypt": 15,
+      "Palestine": 5,
+      "Saudi Arabia": 3,
+      "Morocco": 3,
+      "Diaspora (Belgium)": 3,
+      "Qatar": 3,
+      "Algeria": 2,
+      "Syria": 2,
+      "Sudan": 1,
+      "Iraq": 1,
+      "Jordan": 1,
+      "Tunisia": 1,
+      "Yemen": 1
+    },
+    "batch_subcategories": {
+      "دروس ومحاضرات دينية": 23,
+      "تلاوة القرآن": 21,
+      "الحديث والسنة": 15,
+      "السيرة النبوية": 14,
+      "الفقه والفتاوى": 8,
+      "خطب الجمعة": 8,
+      "دعاء وأذكار ورقية": 6,
+      "تحفيظ وتجويد": 4,
+      "ابتهالات وأناشيد": 3,
+      "تفسير القرآن": 3
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCFhXN8dbzM9fKWG0epim6iA",
+        "name": "Taher Msallem الطاهر مسلم ـ",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 5
+      },
+      {
+        "id": "UC4Bw8wp4uSXKdMKpaJw4aNQ",
+        "name": "قناة الشيخ أحمد سمير الرسمية",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC33STzaYdvdzKhBoSBdGGSg",
+        "name": "مَنافع بودكاست",
+        "country": "Sudan",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-27",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCpV4a28-iIiF7dlph__N7Hg",
+        "name": "الشيخ عراقي حامد",
+        "country": "Iraq",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCcLpgbgLOJwvbTpFFScYGaQ",
+        "name": "أكاديمية تعظيم السنة",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 11
+      },
+      {
+        "id": "UC5aLWLUou90F6dBfVGBOl6A",
+        "name": "وليد عبدالمجيد التعليمية",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC4B4ozEK9EnDxgPMI3ACfpA",
+        "name": "قناة الشيخ الالباني",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCH9S0w8UXQELrhfUX3DV6ZA",
+        "name": "مجالس حديثية",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-23",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC8KbM80qs_O0kEBV1UUatTQ",
+        "name": "كلية أصول الدين جامعة الأزهر",
+        "country": "Egypt",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 7
+      },
+      {
+        "id": "UCDHe5hoU-IWuxt5lZb2v7Yg",
+        "name": "قناة أهل سوس الدعوية",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 20,
+    "timestamp_utc": "2026-12-30T19:41:11.344330+00:00",
+    "queries_run": 58,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 576,
+    "duplicates_total": 337,
+    "duplicates_pct": 58.51,
+    "duplicate_breakdown": {
+      "existing_40816": 244,
+      "removed_pakistani": 1,
+      "previous_new_accepted": 44,
+      "previous_new_rejected": 42,
+      "intra_batch": 6,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 239,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 57,
+      "inactive_15_to_30d": 26,
+      "low_volume_lt4_in_30d": 15,
+      "non_arabic_insufficient_text": 7,
+      "pakistani_or_foreign_keyword": 6,
+      "non_arab_urdu_persian_script": 3,
+      "inactive_gt_30d": 2,
+      "non_islamic_content": 2,
+      "non_arabic_latin_dominant": 2
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 119,
+    "cumulative_accepted": 2286,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 61,
+      "Egypt": 17,
+      "Morocco": 13,
+      "Saudi Arabia": 9,
+      "Syria": 6,
+      "Iraq": 4,
+      "Yemen": 2,
+      "Jordan": 2,
+      "Algeria": 2,
+      "Sudan": 1,
+      "Diaspora (Spain)": 1,
+      "Diaspora (United States)": 1
+    },
+    "batch_subcategories": {
+      "السيرة النبوية": 43,
+      "دروس ومحاضرات دينية": 33,
+      "تلاوة القرآن": 22,
+      "خطب الجمعة": 8,
+      "الفقه والفتاوى": 5,
+      "الحديث والسنة": 3,
+      "العقيدة": 2,
+      "دعاء وأذكار ورقية": 2,
+      "تفسير القرآن": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UC2KxUKiKTojtQv6eqVIj16Q",
+        "name": "أرشيف الزمن",
+        "country": "Yemen",
+        "subcategory": "تفسير القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 5
+      },
+      {
+        "id": "UCTMt4MU1jB8VGmfkRCGdTyA",
+        "name": "مزيج - Mazeej",
+        "country": "Syria",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCBHJq1EFP0DHTRdF4m-zc-Q",
+        "name": "محاضرات الشيخ حميد المبارك",
+        "country": "Unknown (Arab)",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCa-IGlQRcoOxiG0dFmG23tA",
+        "name": "سورة البقرة ـ قراء العالم",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UClnkuScOUyuP5lT_E3AfCIg",
+        "name": "على ذمة الراوي",
+        "country": "Jordan",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCI_Wozi5l79CKQTRzBY-mFA",
+        "name": "جامع كرزكان الكبير",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC8YbneP5ubWq0Jj0VpO1ZHQ",
+        "name": "درر الفوزان - حفظه الله تعالى",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCBjF8lCQMlF3SnEU-W4FAAQ",
+        "name": "قناة مسجد سيد القراء أُبي بن كعب عدن _إنماء",
+        "country": "Yemen",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 11
+      },
+      {
+        "id": "UCGCVGQ0BT4kagXxt8g4bTWA",
+        "name": "دواوين | مع سورتي",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-25",
+        "uploadsLast30Days": 10
+      },
+      {
+        "id": "UCmz6-AfCoG-1Q7FUe3Yk3lg",
+        "name": "ذآكرة امة",
+        "country": "Unknown (Arab)",
+        "subcategory": "السيرة النبوية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 21,
+    "timestamp_utc": "2026-12-30T19:43:15.553268+00:00",
+    "queries_run": 60,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 491,
+    "duplicates_total": 336,
+    "duplicates_pct": 68.43,
+    "duplicate_breakdown": {
+      "existing_40816": 256,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 37,
+      "previous_new_rejected": 40,
+      "intra_batch": 3,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 155,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 38,
+      "inactive_15_to_30d": 14,
+      "low_volume_lt4_in_30d": 12,
+      "pakistani_or_foreign_keyword": 4,
+      "non_islamic_content": 3,
+      "non_arabic_foreign_script": 2,
+      "non_arab_urdu_persian_script": 2
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 80,
+    "cumulative_accepted": 2366,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 32,
+      "Egypt": 20,
+      "Morocco": 8,
+      "Saudi Arabia": 7,
+      "Syria": 3,
+      "Diaspora (Italy)": 3,
+      "Mauritania": 2,
+      "Palestine": 1,
+      "Bahrain": 1,
+      "Algeria": 1,
+      "Oman": 1,
+      "United Arab Emirates": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 24,
+      "دروس ومحاضرات دينية": 21,
+      "خطب الجمعة": 13,
+      "دعاء وأذكار ورقية": 9,
+      "الفقه والفتاوى": 6,
+      "الحديث والسنة": 4,
+      "تحفيظ وتجويد": 2,
+      "تفسير القرآن": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": "tools/arab_batch9/backups/channels_arab_batch_9_b021_20261230T194315Z.json",
+    "sample_accepted": [
+      {
+        "id": "UC_WWUOifzrOpmFHS1dLPJtA",
+        "name": "آيات وتلاوات",
+        "country": "Palestine",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCCvvTSiaU0YvH10IISs5yxw",
+        "name": "الدروس العلمية والدعوية سوريا",
+        "country": "Syria",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-27",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC_1hCPRes3zFhMT3hFYlhmA",
+        "name": "قناة الشيخ مسعود المقبالي",
+        "country": "Unknown (Arab)",
+        "subcategory": "تفسير القرآن",
+        "lastUploadDate": "2026-12-24",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCAAtGk2m9t4RcMWGLws8RCA",
+        "name": "بلامجاملة",
+        "country": "Bahrain",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCCQ6rwW0KLbxy-uTtYxPfsw",
+        "name": "أحمدحقائق موريتانيا 🇲🇷",
+        "country": "Mauritania",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-23",
+        "uploadsLast30Days": 7
+      },
+      {
+        "id": "UCNvdeK4X3UOyTYYL-2E7T-Q",
+        "name": "مؤسسة آفاق التنموية بالشحر",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCXo71lRuTqWlQgaHoMHTbgQ",
+        "name": "Mamin Zeroual",
+        "country": "Algeria",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC3Qlor3RXeql2ncjqsev_Kw",
+        "name": "The Only Correct Understanding of our Religion",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCOvQM-9AQBznEgfpH3_kfWQ",
+        "name": "رحيق الأذكارR",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-25",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCj6pzmidvPjslrF_lsHXhQA",
+        "name": "Trifaie",
+        "country": "Unknown (Arab)",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-24",
+        "uploadsLast30Days": 4
+      }
+    ]
+  },
+  {
+    "batch": 22,
+    "timestamp_utc": "2026-12-30T19:45:16.669156+00:00",
+    "queries_run": 60,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 523,
+    "duplicates_total": 386,
+    "duplicates_pct": 73.8,
+    "duplicate_breakdown": {
+      "existing_40816": 290,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 66,
+      "previous_new_rejected": 25,
+      "intra_batch": 5,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 137,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 23,
+      "low_volume_lt4_in_30d": 11,
+      "pakistani_or_foreign_keyword": 9,
+      "non_arabic_insufficient_text": 5,
+      "inactive_15_to_30d": 5,
+      "non_islamic_content": 3,
+      "non_arab_urdu_persian_script": 1,
+      "non_arabic_foreign_script": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 79,
+    "cumulative_accepted": 2445,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 42,
+      "Egypt": 17,
+      "Diaspora (Turkey)": 5,
+      "Yemen": 3,
+      "Palestine": 2,
+      "Morocco": 2,
+      "Saudi Arabia": 2,
+      "Iraq": 2,
+      "Bahrain": 1,
+      "Libya": 1,
+      "Algeria": 1,
+      "Syria": 1
+    },
+    "batch_subcategories": {
+      "دروس ومحاضرات دينية": 27,
+      "تلاوة القرآن": 17,
+      "الفقه والفتاوى": 11,
+      "خطب الجمعة": 7,
+      "الحديث والسنة": 6,
+      "السيرة النبوية": 5,
+      "دعاء وأذكار ورقية": 2,
+      "تفسير القرآن": 2,
+      "العقيدة": 1,
+      "تحفيظ وتجويد": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCwNiRKQSMtrJyqpDS3Z84Fw",
+        "name": "قناة عميروش ابو عبد الهادي للعلم الشرعي",
+        "country": "Unknown (Arab)",
+        "subcategory": "السيرة النبوية",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 6
+      },
+      {
+        "id": "UCI8enng0wUSrvPfFvXTlTrg",
+        "name": "قناة لؤي قراجه",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCCdLfwQS7yKpNqPRh0BUyAA",
+        "name": "القمة",
+        "country": "Egypt",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCoTYsrJWZbbwydlCn5OtQjA",
+        "name": "جامع حمد بن علي كانو",
+        "country": "Bahrain",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 7
+      },
+      {
+        "id": "UCtFmeryhlvROHvvAc6FT7jA",
+        "name": "أحسن القصص",
+        "country": "Unknown (Arab)",
+        "subcategory": "السيرة النبوية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCg7HEaTudjGrQwXYZrHr6_A",
+        "name": "محمد شاهين",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCzqPvu8jeAicBxPyoBYf3VQ",
+        "name": "قضايا التعليم بالدقهلية برؤية خبير تربوي",
+        "country": "Egypt",
+        "subcategory": "السيرة النبوية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCs2p0A64S0o1wXtiyr-IctQ",
+        "name": "علاءالدين إحداش",
+        "country": "Libya",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-23",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCKdRrOaxtNJKotz_xxDdMkw",
+        "name": "hafiz khair",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-18",
+        "uploadsLast30Days": 13
+      },
+      {
+        "id": "UCJwoetfNuvj0BUy2lbkOU5A",
+        "name": "محمد الرحوي",
+        "country": "Unknown (Arab)",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 23,
+    "timestamp_utc": "2026-12-30T19:47:17.966051+00:00",
+    "queries_run": 55,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 611,
+    "duplicates_total": 432,
+    "duplicates_pct": 70.7,
+    "duplicate_breakdown": {
+      "existing_40816": 293,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 83,
+      "previous_new_rejected": 52,
+      "intra_batch": 4,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 179,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 37,
+      "low_volume_lt4_in_30d": 20,
+      "inactive_15_to_30d": 18,
+      "non_arabic_insufficient_text": 17,
+      "pakistani_or_foreign_keyword": 6,
+      "non_arabic_foreign_script": 4,
+      "non_arab_urdu_persian_script": 2,
+      "inactive_gt_30d": 2,
+      "rss_empty": 1,
+      "non_arabic_latin_dominant": 1,
+      "non_islamic_content": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 70,
+    "cumulative_accepted": 2515,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 51,
+      "Egypt": 7,
+      "Diaspora (Australia)": 4,
+      "Morocco": 1,
+      "Lebanon": 1,
+      "Saudi Arabia": 1,
+      "Syria": 1,
+      "Palestine": 1,
+      "Yemen": 1,
+      "Diaspora (Netherlands)": 1,
+      "Diaspora (United Kingdom)": 1
+    },
+    "batch_subcategories": {
+      "الفقه والفتاوى": 20,
+      "تلاوة القرآن": 14,
+      "دروس ومحاضرات دينية": 9,
+      "الحديث والسنة": 6,
+      "العقيدة": 6,
+      "خطب الجمعة": 5,
+      "السيرة النبوية": 4,
+      "دعاء وأذكار ورقية": 4,
+      "ابتهالات وأناشيد": 1,
+      "تحفيظ وتجويد": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCCR_a7WJD6xFRH2NS9YBkaw",
+        "name": "نور الحكاية",
+        "country": "Unknown (Arab)",
+        "subcategory": "السيرة النبوية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCTc62cjAyrdg4Nth1Gw9SKQ",
+        "name": "قناة درس الروضه الأسبوعي الجديدة",
+        "country": "Morocco",
+        "subcategory": "السيرة النبوية",
+        "lastUploadDate": "2026-12-24",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCwS2T8gdpTgfd68uDw132ng",
+        "name": "طيبة",
+        "country": "Lebanon",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCd_FMXxHnbXBNZpOZLV0oJA",
+        "name": "الشيخ الروحاني أبو قاسم",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCqqXb6RRHL0FQu8xZXXkttg",
+        "name": "تحصين النفس",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCql-j-6PVHuv-s_cn7hOf2w",
+        "name": "مشوار وحكاية",
+        "country": "Saudi Arabia",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 13
+      },
+      {
+        "id": "UCOgYIfxi1tNWft0J2QKYXuw",
+        "name": "سَنَد | SANAD",
+        "country": "Unknown (Arab)",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCBa2YJH6PaDA-R8sRf970cQ",
+        "name": "علي بن محمد بن عبدالله آل عجير الغامدي",
+        "country": "Unknown (Arab)",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCiBQ9w7_w6XAaYUCnPdcJIQ",
+        "name": "محمد بن عبد الحميد الزُّبيدي",
+        "country": "Unknown (Arab)",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 9
+      },
+      {
+        "id": "UCJkOshnAyZB0PuYBy4-XlmQ",
+        "name": "الشيخ عامر بهجت - قناة إحتياطية",
+        "country": "Unknown (Arab)",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 24,
+    "timestamp_utc": "2026-12-30T20:04:48.996142+00:00",
+    "queries_run": 55,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 632,
+    "duplicates_total": 418,
+    "duplicates_pct": 66.14,
+    "duplicate_breakdown": {
+      "existing_40816": 248,
+      "removed_pakistani": 2,
+      "previous_new_accepted": 118,
+      "previous_new_rejected": 44,
+      "intra_batch": 6,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 214,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 17,
+      "low_volume_lt4_in_30d": 16,
+      "non_arabic_foreign_script": 14,
+      "non_arabic_insufficient_text": 13,
+      "inactive_15_to_30d": 9,
+      "pakistani_or_foreign_keyword": 8,
+      "non_arab_urdu_persian_script": 7,
+      "non_islamic_content": 5,
+      "inactive_gt_30d": 4,
+      "non_arabic_latin_dominant": 2
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 119,
+    "cumulative_accepted": 2634,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 105,
+      "Morocco": 4,
+      "Palestine": 2,
+      "Egypt": 2,
+      "Iraq": 2,
+      "Syria": 1,
+      "Algeria": 1,
+      "Saudi Arabia": 1,
+      "Diaspora (France)": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 36,
+      "تحفيظ وتجويد": 23,
+      "العقيدة": 22,
+      "دروس ومحاضرات دينية": 16,
+      "الفقه والفتاوى": 7,
+      "خطب الجمعة": 6,
+      "الحديث والسنة": 5,
+      "دعاء وأذكار ورقية": 2,
+      "السيرة النبوية": 1,
+      "تفسير القرآن": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": "tools/arab_batch9/backups/channels_arab_batch_9_b024_20261230T200448Z.json",
+    "sample_accepted": [
+      {
+        "id": "UCCKQxDfs0eIVsLmnc4JVtpQ",
+        "name": "عقيدة السلف اصحاب الحديث",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCtz2LxBl4KOxJTNUmxC5BCQ",
+        "name": "قناة معاذ الحقان",
+        "country": "Unknown (Arab)",
+        "subcategory": "العقيدة",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 7
+      },
+      {
+        "id": "UC0rKnFa1otyTxktQNLU7hlQ",
+        "name": "دروس وفوائد فضيلة الشيخ قاسم محمد دابنغو وفقه الله",
+        "country": "Unknown (Arab)",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCiSvWuxCDQFo6dZew6UzCjQ",
+        "name": "قناة البداية",
+        "country": "Unknown (Arab)",
+        "subcategory": "العقيدة",
+        "lastUploadDate": "2026-12-27",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCo2ic4COqm64b79i23ReaOg",
+        "name": "الشيخ جمال الدين وفقه الله",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 12
+      },
+      {
+        "id": "UCdFQ4Z9YLprdt9GbnLd_Aeg",
+        "name": "الزاد الدعوي",
+        "country": "Unknown (Arab)",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 10
+      },
+      {
+        "id": "UCVf1T4m7DQav4-rh9aGw3vw",
+        "name": "الشيخ خالد العجوز أبو طلحة",
+        "country": "Unknown (Arab)",
+        "subcategory": "العقيدة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCRuO_rhRO1f_wCG_keJ6yCA",
+        "name": "مؤسسة تدبّر للدراسات والاستشارات القرآنية_فرع حلب",
+        "country": "Syria",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC71IaNIn7BNll1jNp-fdonQ",
+        "name": "قناة عيسى العازمي",
+        "country": "Unknown (Arab)",
+        "subcategory": "العقيدة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCRllogzS0uFcgM8ki8BnI6w",
+        "name": "الجواهر البغدادية",
+        "country": "Unknown (Arab)",
+        "subcategory": "العقيدة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 25,
+    "timestamp_utc": "2026-12-30T20:06:46.422500+00:00",
+    "queries_run": 58,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 926,
+    "duplicates_total": 733,
+    "duplicates_pct": 79.16,
+    "duplicate_breakdown": {
+      "existing_40816": 536,
+      "removed_pakistani": 4,
+      "previous_new_accepted": 141,
+      "previous_new_rejected": 41,
+      "intra_batch": 11,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 193,
+    "rejected_reasons": {
+      "low_volume_lt4_in_30d": 14,
+      "non_arab_urdu_persian_script": 11,
+      "non_arabic_insufficient_text": 10,
+      "pakistani_or_foreign_keyword": 8,
+      "non_islamic_low_signal": 7,
+      "non_arabic_latin_dominant": 6,
+      "non_arabic_foreign_script": 5,
+      "non_islamic_content": 4,
+      "rss_empty": 2,
+      "inactive_15_to_30d": 2
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 124,
+    "cumulative_accepted": 2758,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 112,
+      "Saudi Arabia": 4,
+      "Palestine": 2,
+      "Jordan": 2,
+      "Iraq": 1,
+      "Egypt": 1,
+      "Libya": 1,
+      "Morocco": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 74,
+      "دعاء وأذكار ورقية": 30,
+      "ابتهالات وأناشيد": 15,
+      "الحديث والسنة": 2,
+      "دروس ومحاضرات دينية": 2,
+      "السيرة النبوية": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCExPIJQlXoaeoMr1nyzbPCg",
+        "name": "Merciful - القرآن الكريم",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCKJOBBuVJug4mKxE5uBeoWw",
+        "name": "أحاديث",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 14
+      },
+      {
+        "id": "UCKsAWUx0pdGWm0eFJ34bMNg",
+        "name": "SIHAM ALGÉRIENNE",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC1dbgCV4233J_BxhffMKjGw",
+        "name": "نور وهداية",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 6
+      },
+      {
+        "id": "UCIU9my-T9ijvsQsxzlVvwAA",
+        "name": "رقية وحفظ",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCtrbFv_Pnn6WsYLioKm-OkQ",
+        "name": "قِصَصُنا | Qesasuna",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCYkq10k0YKypIummHQjuKbQ",
+        "name": "Hams Altilawa همس التلاوة",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCIsanXAMmrKdQesgBrne_eg",
+        "name": "نفحات دعاء",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCWTrJ5gUAzeHjBsv6FksRWw",
+        "name": "الغيث",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCAXE_3yN8tKLjpg6asSH7ig",
+        "name": "بركة سورة البقرة - قصص واقعية",
+        "country": "Saudi Arabia",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 26,
+    "timestamp_utc": "2026-12-30T20:08:55.976150+00:00",
+    "queries_run": 58,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 545,
+    "duplicates_total": 297,
+    "duplicates_pct": 54.5,
+    "duplicate_breakdown": {
+      "existing_40816": 213,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 44,
+      "previous_new_rejected": 20,
+      "intra_batch": 20,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 248,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 88,
+      "inactive_15_to_30d": 22,
+      "low_volume_lt4_in_30d": 14,
+      "non_arabic_insufficient_text": 7,
+      "non_arab_urdu_persian_script": 7,
+      "non_islamic_content": 6,
+      "non_arabic_latin_dominant": 6,
+      "pakistani_or_foreign_keyword": 5,
+      "non_arabic_foreign_script": 3
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 90,
+    "cumulative_accepted": 2848,
+    "target": 5000,
+    "batch_countries": {
+      "Morocco": 51,
+      "Unknown (Arab)": 28,
+      "Saudi Arabia": 3,
+      "Tunisia": 2,
+      "Algeria": 1,
+      "Iraq": 1,
+      "Kuwait": 1,
+      "Diaspora (France)": 1,
+      "Egypt": 1,
+      "Syria": 1
+    },
+    "batch_subcategories": {
+      "دروس ومحاضرات دينية": 31,
+      "خطب الجمعة": 26,
+      "تلاوة القرآن": 25,
+      "تحفيظ وتجويد": 3,
+      "الحديث والسنة": 2,
+      "الفقه والفتاوى": 2,
+      "السيرة النبوية": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCTxeKCHuV9Usaf3auohpbsw",
+        "name": "Alderi | الديري",
+        "country": "Tunisia",
+        "subcategory": "تحفيظ وتجويد",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 5
+      },
+      {
+        "id": "UCGxCYXuWm5qFHy8NoF817Zg",
+        "name": "سمادج",
+        "country": "Morocco",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC38w9wQG-qQAdSHRsOqr30A",
+        "name": "أسرار فاس : خلف الاسوار العتيقة",
+        "country": "Morocco",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCDI4cLPdc4qzaReEO3oJfxQ",
+        "name": "فراس براق",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCgRgKAt3w77JTqufV8QblRg",
+        "name": "قناة الشَّيخ أبو اليسر محمد المراكشي",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 14
+      },
+      {
+        "id": "UC7lhsgORaOViokiyRISvPVA",
+        "name": "انوار عشير anuar achir",
+        "country": "Morocco",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-22",
+        "uploadsLast30Days": 8
+      },
+      {
+        "id": "UCYSlphRw8kJFzZe6tA2ZWhg",
+        "name": "رضوان عشير rduan achir",
+        "country": "Morocco",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC9550PKf-xJf_97HpuEw0pQ",
+        "name": "Oujda Région",
+        "country": "Saudi Arabia",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCHbD1mkH7yfjMmV_q9iB1kQ",
+        "name": "محبي الشيخ رضوان معتوق",
+        "country": "Morocco",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 8
+      },
+      {
+        "id": "UCAaLZHiUan7o4kpklBMJp5g",
+        "name": "Rachid vlogos",
+        "country": "Morocco",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 27,
+    "timestamp_utc": "2026-12-30T20:10:55.908622+00:00",
+    "queries_run": 58,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 445,
+    "duplicates_total": 267,
+    "duplicates_pct": 60.0,
+    "duplicate_breakdown": {
+      "existing_40816": 194,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 26,
+      "previous_new_rejected": 15,
+      "intra_batch": 32,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 178,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 52,
+      "inactive_15_to_30d": 18,
+      "low_volume_lt4_in_30d": 14,
+      "pakistani_or_foreign_keyword": 8,
+      "non_arabic_insufficient_text": 6,
+      "non_arab_urdu_persian_script": 4,
+      "non_islamic_content": 4,
+      "rss_empty": 3,
+      "non_arabic_latin_dominant": 2,
+      "inactive_gt_30d": 2,
+      "non_arabic_foreign_script": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 64,
+    "cumulative_accepted": 2912,
+    "target": 5000,
+    "batch_countries": {
+      "Algeria": 35,
+      "Unknown (Arab)": 15,
+      "Morocco": 10,
+      "Yemen": 1,
+      "Egypt": 1,
+      "Tunisia": 1,
+      "Palestine": 1
+    },
+    "batch_subcategories": {
+      "دروس ومحاضرات دينية": 36,
+      "تلاوة القرآن": 15,
+      "خطب الجمعة": 5,
+      "الفقه والفتاوى": 3,
+      "الحديث والسنة": 2,
+      "دعاء وأذكار ورقية": 2,
+      "السيرة النبوية": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": "tools/arab_batch9/backups/channels_arab_batch_9_b027_20261230T201055Z.json",
+    "sample_accepted": [
+      {
+        "id": "UCsBIdXqvyUDEG6PYfn8Bqcw",
+        "name": "Lahoucine Yassin",
+        "country": "Morocco",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC0uTil39utDvB94lDU5cBvw",
+        "name": "قناة مس غادة شعبان لغة عربية وقصص تربوية",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCw6p53L4CuWvG_Y5R9u1DNg",
+        "name": "🌺 Zinna éducation🌺قناة زينة التعليمية",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCqWNVS49WPSWzzcSoSvSVzw",
+        "name": "le5",
+        "country": "Morocco",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCy1QFsX5k95-Fkos0YR1gqw",
+        "name": "La vérité",
+        "country": "Morocco",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-24",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC_2hcU0T9Mbc5r7V1b0o-UQ",
+        "name": "bm_sport",
+        "country": "Morocco",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC4lnyhZQqf2WBauLsTg7DLA",
+        "name": "وعي  بلاس",
+        "country": "Morocco",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 13
+      },
+      {
+        "id": "UCtOh0l3I9geb_igExrVct-g",
+        "name": "ليشيالمشصهدلمقاستشهالحبلةلمليشيا﷽ﷻ﷽ﷺاللّٰه اللّٰه",
+        "country": "Yemen",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC8HECAhtKDux4anh1qpcu0g",
+        "name": "حكاوي تيوب",
+        "country": "Egypt",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC_eXtrD3q1cuDiU-J2h-HYA",
+        "name": "الجزائر الآن",
+        "country": "Algeria",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 28,
+    "timestamp_utc": "2026-12-30T20:13:03.099053+00:00",
+    "queries_run": 38,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 301,
+    "duplicates_total": 263,
+    "duplicates_pct": 87.38,
+    "duplicate_breakdown": {
+      "existing_40816": 237,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 15,
+      "previous_new_rejected": 2,
+      "intra_batch": 9,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 38,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 4,
+      "inactive_15_to_30d": 4,
+      "non_arab_urdu_persian_script": 2,
+      "pakistani_or_foreign_keyword": 2,
+      "non_arabic_latin_dominant": 1,
+      "low_volume_lt4_in_30d": 1,
+      "non_arabic_foreign_script": 1,
+      "inactive_gt_30d": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 22,
+    "cumulative_accepted": 2934,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 20,
+      "Saudi Arabia": 2
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 19,
+      "تحفيظ وتجويد": 2,
+      "دعاء وأذكار ورقية": 1
+    },
+    "consecutive_high_dup_batches": 1,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCHvYatp_1ojb3hNkzZAlTBw",
+        "name": "روح القرآن",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 10
+      },
+      {
+        "id": "UCS-AiotnLpqVoSO010Kbksw",
+        "name": "تلاوات الشيوخ",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-23",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC_WrREn-3fYD8NPIOPPLKJQ",
+        "name": "شفاءٌ لما في الصدور",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCE0rWnl3Q9MgeTO_gY5vZ7Q",
+        "name": "سكينة",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCXtsjBjZ3SXg6HJ-TOzxn8w",
+        "name": "مِشكاةُ الوحي Mishkat Alwahi",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC8t4j_PFV4CrJt_YhqucukA",
+        "name": "دولة القرآن الكريم",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 9
+      },
+      {
+        "id": "UCtunS79ZJ0Vk_cjPKOpG9qQ",
+        "name": "فتوح العارفين",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCHflgGuNUEUYLGRYOGb5wBg",
+        "name": "𝕭𝖊𝖑𝖆𝖑_𝖊𝖒𝖆𝖉",
+        "country": "Unknown (Arab)",
+        "subcategory": "تحفيظ وتجويد",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCN45QC7vKNk-HOX1NXGBOig",
+        "name": "القارئ إبراهيم أبوزيد",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCILCctdutXl7GcvZVcUdSiA",
+        "name": "تلاوة ونور | Tilawa & Noor",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 29,
+    "timestamp_utc": "2026-12-30T20:15:04.290464+00:00",
+    "queries_run": 60,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 452,
+    "duplicates_total": 278,
+    "duplicates_pct": 61.5,
+    "duplicate_breakdown": {
+      "existing_40816": 191,
+      "removed_pakistani": 2,
+      "previous_new_accepted": 44,
+      "previous_new_rejected": 29,
+      "intra_batch": 12,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 174,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 21,
+      "low_volume_lt4_in_30d": 19,
+      "non_arabic_insufficient_text": 17,
+      "inactive_15_to_30d": 16,
+      "non_arabic_foreign_script": 12,
+      "non_arab_urdu_persian_script": 6,
+      "non_islamic_content": 5,
+      "inactive_gt_30d": 5,
+      "pakistani_or_foreign_keyword": 4,
+      "non_arabic_latin_dominant": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 68,
+    "cumulative_accepted": 3002,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 36,
+      "Iraq": 6,
+      "Palestine": 5,
+      "Lebanon": 5,
+      "Saudi Arabia": 4,
+      "Morocco": 3,
+      "Yemen": 2,
+      "United Arab Emirates": 2,
+      "Syria": 1,
+      "Diaspora (United States)": 1,
+      "Tunisia": 1,
+      "Libya": 1,
+      "Sudan": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 33,
+      "خطب الجمعة": 19,
+      "دروس ومحاضرات دينية": 8,
+      "الفقه والفتاوى": 4,
+      "الحديث والسنة": 2,
+      "تحفيظ وتجويد": 1,
+      "العقيدة": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCGDZafnveUlohrbjWtTBlfw",
+        "name": "نبع القصص الخالدة",
+        "country": "Unknown (Arab)",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCIzqnKAukm0nRah3EjRl11A",
+        "name": "مؤسّسة جيل الإيمان التّعليميّة",
+        "country": "Syria",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCScbpjoEX8jqLq9jGqzOtDQ",
+        "name": "فضيلة الشيخ صالح حمدي السيسي",
+        "country": "Unknown (Arab)",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 8
+      },
+      {
+        "id": "UC2gFhg8mOKWPYHee4YVsGIA",
+        "name": "دعوة ينبع الصناعية",
+        "country": "Saudi Arabia",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-24",
+        "uploadsLast30Days": 10
+      },
+      {
+        "id": "UCaKgzlCHcuY5rPnO2GLT2ew",
+        "name": "بصيرة",
+        "country": "Unknown (Arab)",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCidLcgqPjgGbvtQeb5VPc1w",
+        "name": "كوارث طبيعية | Natural Disasters",
+        "country": "Diaspora (United States)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 10
+      },
+      {
+        "id": "UCJV1fsE3HGV_6g5ieidTFQQ",
+        "name": "محمد الهذلي",
+        "country": "Saudi Arabia",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCrs2cIIx0vaACZeyCEuHZug",
+        "name": "مسجد عاشور – تلاوات الشيخ عبد الرحمن محمد",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-27",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCKXkGOd1b1DxLvC49qPCQmg",
+        "name": "أيوب عوينتي - AOUINTI Ayoub",
+        "country": "Tunisia",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 7
+      },
+      {
+        "id": "UCwxjutW9NE1XZX_n5dC8iEA",
+        "name": "خَفْقُ الآيات",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 30,
+    "timestamp_utc": "2026-12-30T20:17:05.382927+00:00",
+    "queries_run": 65,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 490,
+    "duplicates_total": 352,
+    "duplicates_pct": 71.84,
+    "duplicate_breakdown": {
+      "existing_40816": 258,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 37,
+      "previous_new_rejected": 49,
+      "intra_batch": 8,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 138,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 31,
+      "low_volume_lt4_in_30d": 17,
+      "non_arabic_foreign_script": 13,
+      "inactive_15_to_30d": 7,
+      "pakistani_or_foreign_keyword": 6,
+      "non_arab_urdu_persian_script": 5,
+      "non_arabic_insufficient_text": 4,
+      "non_islamic_content": 4,
+      "rss_empty": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 50,
+    "cumulative_accepted": 3052,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 17,
+      "Egypt": 6,
+      "Syria": 6,
+      "Yemen": 6,
+      "Saudi Arabia": 4,
+      "Algeria": 3,
+      "Morocco": 2,
+      "Iraq": 2,
+      "Kuwait": 1,
+      "Tunisia": 1,
+      "Jordan": 1,
+      "Palestine": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 20,
+      "خطب الجمعة": 19,
+      "دروس ومحاضرات دينية": 4,
+      "الحديث والسنة": 3,
+      "الفقه والفتاوى": 2,
+      "ابتهالات وأناشيد": 1,
+      "دعاء وأذكار ورقية": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": "tools/arab_batch9/backups/channels_arab_batch_9_b030_20261230T201705Z.json",
+    "sample_accepted": [
+      {
+        "id": "UC7uPDCFWcqczfyejbYX00Qg",
+        "name": "Tapestry with heba mohammad",
+        "country": "Kuwait",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCF4wWhOK7_OuO2STvt9jFBA",
+        "name": "جامع الامام الهادي | ببلدة الجبيل",
+        "country": "Saudi Arabia",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 13
+      },
+      {
+        "id": "UCYNFkWNTIb0wc8ClhxyoA4w",
+        "name": "بيت الجنادريه الاعلامية",
+        "country": "Saudi Arabia",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-21",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCMLL6x30P6nWsD7W_JQXFGg",
+        "name": "Zaman - زمان",
+        "country": "Unknown (Arab)",
+        "subcategory": "الفقه والفتاوى",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 14
+      },
+      {
+        "id": "UCnBMhO3TovnAKZBUJTi6JtA",
+        "name": "الشيخ خالد بن بلال آل فطيح",
+        "country": "Saudi Arabia",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCnpOdWc-2RoLcMz67-N8S0Q",
+        "name": "سابقة",
+        "country": "Unknown (Arab)",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 9
+      },
+      {
+        "id": "UC2VbQth4Mv0gHF1FzSyUamA",
+        "name": "خطب الشيخ محمود على على حسن بنى سويف",
+        "country": "Unknown (Arab)",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-25",
+        "uploadsLast30Days": 4
+      },
+      {
+        "id": "UCmefv_T3sVlKTYJCgwZ8RQw",
+        "name": "قناة لؤلؤة صعيد مصر 2 احمد الريس",
+        "country": "Egypt",
+        "subcategory": "الحديث والسنة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCaBxj4Ny3fj2tGGx6GMuF5g",
+        "name": "الطريقة الجامعة",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCXXEPXmkSUeYFxDbtFlRZ9w",
+        "name": "قناة النحو أسهل مع أستاذ محمد عاشور",
+        "country": "Egypt",
+        "subcategory": "خطب الجمعة",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 31,
+    "timestamp_utc": "2026-12-30T20:19:14.460412+00:00",
+    "queries_run": 55,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 609,
+    "duplicates_total": 474,
+    "duplicates_pct": 77.83,
+    "duplicate_breakdown": {
+      "existing_40816": 350,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 91,
+      "previous_new_rejected": 8,
+      "intra_batch": 25,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 135,
+    "rejected_reasons": {
+      "low_volume_lt4_in_30d": 8,
+      "non_arab_urdu_persian_script": 8,
+      "inactive_15_to_30d": 6,
+      "rss_empty": 4,
+      "pakistani_or_foreign_keyword": 4,
+      "non_arabic_latin_dominant": 3,
+      "non_islamic_content": 1,
+      "non_arabic_insufficient_text": 1,
+      "non_arabic_foreign_script": 1,
+      "non_islamic_low_signal": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 98,
+    "cumulative_accepted": 3150,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 86,
+      "Morocco": 5,
+      "Saudi Arabia": 4,
+      "Palestine": 1,
+      "Iraq": 1,
+      "Syria": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 91,
+      "دعاء وأذكار ورقية": 3,
+      "تحفيظ وتجويد": 2,
+      "دروس ومحاضرات دينية": 1,
+      "تفسير القرآن": 1
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCdbPc7wnBMb8FOtNFsrYghA",
+        "name": "جامع الشيخ محمد بن عمير الهنائي",
+        "country": "Unknown (Arab)",
+        "subcategory": "دروس ومحاضرات دينية",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 9
+      },
+      {
+        "id": "UCgUBlmSuuYckdOW7EWZH-YQ",
+        "name": "سكينة القرآن",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UChzJgvm9Mx7qQ6eh6j3Zuag",
+        "name": "الصوت التونسى - القران الكريم",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-26",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UC-ZJcV1t25dJr5pjvF3miHg",
+        "name": "AlQuran_AlKarem-AdelAhmed",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCD4lMIjV2tWl-9x9z26RBGQ",
+        "name": "روح المحراب - مسجد التقوى",
+        "country": "Morocco",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCrJhaRXdkz8JHPnEQaM7ljg",
+        "name": "قراءات | إندثار",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCGIYSYovncBdvLbbb6UK6rw",
+        "name": "محب الشيخ علي جابر",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCllY1SWpczNxsBhdVELTB8A",
+        "name": "قناة الخير",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCaaE5YpJ75AAl5FyhbYCSpQ",
+        "name": "طريق اليقين | Tariq Al-Yaqeen",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 14
+      },
+      {
+        "id": "UCcGDrC0R7ew5T7q3ODYHGtQ",
+        "name": "Noor Ul Quran",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      }
+    ]
+  },
+  {
+    "batch": 32,
+    "timestamp_utc": "2026-12-30T20:21:07.435557+00:00",
+    "queries_run": 58,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 668,
+    "duplicates_total": 530,
+    "duplicates_pct": 79.34,
+    "duplicate_breakdown": {
+      "existing_40816": 349,
+      "removed_pakistani": 1,
+      "previous_new_accepted": 128,
+      "previous_new_rejected": 28,
+      "intra_batch": 24,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 138,
+    "rejected_reasons": {
+      "non_arab_urdu_persian_script": 9,
+      "low_volume_lt4_in_30d": 8,
+      "inactive_15_to_30d": 7,
+      "non_islamic_low_signal": 6,
+      "non_arabic_latin_dominant": 4,
+      "pakistani_or_foreign_keyword": 3,
+      "non_arabic_insufficient_text": 3,
+      "non_arabic_foreign_script": 3
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 95,
+    "cumulative_accepted": 3245,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 89,
+      "Saudi Arabia": 2,
+      "Bahrain": 1,
+      "Egypt": 1,
+      "Morocco": 1,
+      "Palestine": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 84,
+      "دعاء وأذكار ورقية": 9,
+      "تحفيظ وتجويد": 2
+    },
+    "consecutive_high_dup_batches": 0,
+    "stopped_due_to_high_dup": false,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCxAwf3BQw2VyVF5N9y-9xmA",
+        "name": "نور الإيمان",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 11
+      },
+      {
+        "id": "UCY9jfVzMqITKLoafHF_ubZw",
+        "name": "أسمازاد",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCDGrkSbP-q5BOhsjYOQmi_g",
+        "name": "حمزة أسد الله",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 11
+      },
+      {
+        "id": "UCOAEG0ORmGRlqm1OF_HZ4rw",
+        "name": "ayman Ebrahim - قرآن",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-28",
+        "uploadsLast30Days": 7
+      },
+      {
+        "id": "UCvnTb8vHX7Hpym2vriqqXOQ",
+        "name": "محمد",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCWbPy9dCzn4DkyzmPg3BQWA",
+        "name": "ليالي القصص والحكايات",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCBAmKOSptajzu6WYcsvUz0A",
+        "name": "Sunnah Thread أثر السنة (Athar Al-Sunnah)",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCifEBMIdVP-QpRT3AsZUbjw",
+        "name": "بركة الدعاء blessing Dua",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCIiptzgDlz69HN_sQQqdagw",
+        "name": "وِردُ المُسلم",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCb5mz6lPUU2KbpGVneee4AA",
+        "name": "أدعية دينية مستجابة بإذن الله",
+        "country": "Unknown (Arab)",
+        "subcategory": "دعاء وأذكار ورقية",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 10
+      }
+    ]
+  },
+  {
+    "batch": 33,
+    "timestamp_utc": "2026-12-30T20:23:05.720589+00:00",
+    "queries_run": 58,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 637,
+    "duplicates_total": 520,
+    "duplicates_pct": 81.63,
+    "duplicate_breakdown": {
+      "existing_40816": 336,
+      "removed_pakistani": 4,
+      "previous_new_accepted": 141,
+      "previous_new_rejected": 33,
+      "intra_batch": 6,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 117,
+    "rejected_reasons": {
+      "non_islamic_low_signal": 10,
+      "pakistani_or_foreign_keyword": 7,
+      "non_arabic_insufficient_text": 7,
+      "low_volume_lt4_in_30d": 6,
+      "non_arab_urdu_persian_script": 4,
+      "inactive_15_to_30d": 3,
+      "non_arabic_foreign_script": 1,
+      "non_islamic_content": 1,
+      "non_arabic_latin_dominant": 1,
+      "inactive_gt_30d": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 76,
+    "cumulative_accepted": 3321,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 72,
+      "Saudi Arabia": 2,
+      "Morocco": 1,
+      "Yemen": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 73,
+      "الحديث والسنة": 1,
+      "دعاء وأذكار ورقية": 1,
+      "العقيدة": 1
+    },
+    "consecutive_high_dup_batches": 1,
+    "stopped_due_to_high_dup": false,
+    "backup_created": "tools/arab_batch9/backups/channels_arab_batch_9_b033_20261230T202305Z.json",
+    "sample_accepted": [
+      {
+        "id": "UCyvD2vOqRCjEfeo70KpzuGg",
+        "name": "꧁sabreenqasm22꧂",
+        "country": "Saudi Arabia",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCw_WzchSXV45gI9D1X3FlEQ",
+        "name": "Omar Abdo | عمر عبدو",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCSqmAWrB3qdU6ywMv9nGatA",
+        "name": "FaithSpark",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCFtjrA9G7_LCNjPBkiNxQzg",
+        "name": "★ KAIDO طاقم تنين",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-24",
+        "uploadsLast30Days": 6
+      },
+      {
+        "id": "UCi3qCG8JBBZ3V1f-5OKIxtQ",
+        "name": "AlQuran",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCGgrxw_TH1xHYpfOIOHAJ6Q",
+        "name": "القرآن الكريم | تلاوات",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCErVEiLRQArntQPPNUYYOfg",
+        "name": "QuietVerses",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCjtzrzDrkwevqnF-gWTOUSw",
+        "name": "جامع التلاوات",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCAw5rDMiuv2z25i24l0IaNg",
+        "name": "PeakDrive",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UClikpkb0mq0RTlLsBiz5_Pg",
+        "name": "روائع وإبداعات قرانيه",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-29",
+        "uploadsLast30Days": 7
+      }
+    ]
+  },
+  {
+    "batch": 34,
+    "timestamp_utc": "2026-12-30T20:25:07.274326+00:00",
+    "queries_run": 58,
+    "search_429_queries": 0,
+    "raw_candidates_seen": 1190,
+    "duplicates_total": 1018,
+    "duplicates_pct": 85.55,
+    "duplicate_breakdown": {
+      "existing_40816": 585,
+      "removed_pakistani": 0,
+      "previous_new_accepted": 252,
+      "previous_new_rejected": 123,
+      "intra_batch": 58,
+      "already_in_retry_queue": 0
+    },
+    "rss_candidates_checked": 172,
+    "rejected_reasons": {
+      "non_arab_urdu_persian_script": 22,
+      "non_islamic_low_signal": 21,
+      "low_volume_lt4_in_30d": 13,
+      "non_arabic_insufficient_text": 11,
+      "non_arabic_foreign_script": 5,
+      "pakistani_or_foreign_keyword": 4,
+      "non_arabic_latin_dominant": 4,
+      "inactive_15_to_30d": 4,
+      "non_islamic_content": 1
+    },
+    "retry_queued_added": 0,
+    "retry_queue_total": 0,
+    "net_new_very_active_added": 87,
+    "cumulative_accepted": 3408,
+    "target": 5000,
+    "batch_countries": {
+      "Unknown (Arab)": 74,
+      "Saudi Arabia": 3,
+      "Egypt": 3,
+      "Morocco": 2,
+      "Mauritania": 1,
+      "Libya": 1,
+      "Iraq": 1,
+      "Diaspora (Spain)": 1,
+      "Lebanon": 1
+    },
+    "batch_subcategories": {
+      "تلاوة القرآن": 81,
+      "خطب الجمعة": 5,
+      "دعاء وأذكار ورقية": 1
+    },
+    "consecutive_high_dup_batches": 2,
+    "stopped_due_to_high_dup": true,
+    "backup_created": null,
+    "sample_accepted": [
+      {
+        "id": "UCbq37-pDK-fdaRAk03mq8NQ",
+        "name": "حسن عزت Hassan Ezat",
+        "country": "Saudi Arabia",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCVXrIJk2mTos-S5AVJGXLAQ",
+        "name": "القرآن نور -Quran",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCYOyYrFMRoESvVi1WNiblMg",
+        "name": "هدي وشفاء",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCVOGHsFjh9yFVffebMKbCdg",
+        "name": "زادُ المسير",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCAqTvXnQSYTFFZ5ajX7t7Bg",
+        "name": "NOOR_E_QUDRAT",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCj_53FHoipNylNC9xijKhTA",
+        "name": "Quran With Meaning",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-27",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCzmTk0Y0GXbyhIckMsSWr1g",
+        "name": "اياتك - AYATIK",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCC-clVOFZkX4fE6FGG61boA",
+        "name": "مجد التلاوة",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 10
+      },
+      {
+        "id": "UC8dQuthf69gvCvSyr0h6XnA",
+        "name": "هُدانا | Hodana Quran",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 15
+      },
+      {
+        "id": "UCZoXS9hrFOeC1tzgf7cQySw",
+        "name": "هدوء الروح - Quiet Soul",
+        "country": "Unknown (Arab)",
+        "subcategory": "تلاوة القرآن",
+        "lastUploadDate": "2026-12-30",
+        "uploadsLast30Days": 4
+      }
+    ]
+  }
+]

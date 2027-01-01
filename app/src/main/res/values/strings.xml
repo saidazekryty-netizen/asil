@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">راصد القنوات</string>
+
+    <!-- Navigation -->
+    <string name="nav_feed">الرائج</string>
+    <string name="nav_alarms">الإنذارات</string>
+    <string name="nav_great_alarm">الإنذار العظيم</string>
+    <string name="nav_channels">القنوات</string>
+    <string name="nav_upload">الرفع</string>
+    <string name="nav_status">الحالة</string>
+
+    <!-- Feed -->
+    <string name="feed_title">راصد الفيديوهات</string>
+    <string name="feed_subtitle">نافذة 6 ساعات • حذف تلقائي</string>
+    <string name="feed_search_hint">بحث في عناوين الفيديوهات…</string>
+    <string name="sort_hot_new">الأحدث والأروج</string>
+    <string name="sort_trending">الأكثر رواجاً</string>
+    <string name="sort_newest">الأحدث نشراً</string>
+    <string name="sort_fewest_subs">الأقل مشتركين</string>
+    <string name="sort_highest_views">الأعلى مشاهدات</string>
+    <string name="filter_button">فلترة</string>
+    <string name="filter_title">تصفية النتائج</string>
+    <string name="filter_country_label">الدولة</string>
+    <string name="filter_country_all">كل الدول</string>
+    <string name="filter_subs_label">نطاق المشتركين</string>
+    <string name="filter_subs_min">الحد الأدنى</string>
+    <string name="filter_subs_max">الحد الأقصى</string>
+    <string name="filter_apply">تطبيق الفلتر</string>
+    <string name="filter_reset">إعادة ضبط</string>
+    <string name="dead_videos_show">عرض الميتة (%1$d)</string>
+    <string name="dead_videos_hide">إخفاء الميتة (%1$d)</string>
+    <string name="dead_badge">راكد</string>
+    <string name="views_per_hour_format">%1$s / ساعة</string>
+    <string name="views_format">%1$s مشاهدة</string>
+    <string name="subs_format">%1$s مشترك</string>
+    <string name="subs_unknown">مشتركين غير معروف</string>
+    <string name="expires_in_format">يُحذف بعد %1$s</string>
+    <string name="open_video">فتح الفيديو</string>
+    <string name="empty_feed_title">لا توجد فيديوهات نشطة حالياً</string>
+    <string name="empty_feed_body">ارفع ملف قنوات JSON أو CSV، وسيبدأ الرصد المجاني عبر RSS بعرض الفيديوهات الجديدة فور نشرها.</string>
+    <string name="empty_feed_upload_cta">رفع ملف قنوات</string>
+    <string name="empty_feed_poll_cta">فحص جميع القنوات الآن</string>
+    <string name="empty_feed_scanning_title">جارٍ التقاط الإشارات عبر RSS…</string>
+    <string name="empty_feed_scanning_body">يتم الآن فحص القنوات على دفعات (%1$s / %2$s قناة مهيّأة). ستظهر الفيديوهات المنشورة خلال آخر 6 ساعات تلقائياً.</string>
+    <string name="feed_live_scan_progress">جارٍ فحص RSS الآن… (%1$s / %2$s قناة)</string>
+    <string name="feed_scan_live_header">جارٍ الفحص: %1$s / %2$s قناة • جديد: %3$s</string>
+    <string name="feed_scan_live_timing">المنقضي: %1$s • المتبقي: %2$s • %3$s طلب/ث • 304: %4$d</string>
+    <string name="feed_scan_cancel_button">إلغاء الفحص</string>
+    <string name="feed_rss_error_banner">تعذّر جلب بعض خلاصات RSS (%1$d خطأ): %2$s</string>
+    <string name="feed_sort_summary">%1$d فيديو • الترتيب: %2$s</string>
+    <string name="stats_pending">بانتظار الإحصائيات</string>
+    <string name="stats_no_key_hint">مشاهدات RSS المجانية مفعّلة • أضف مفتاح YouTube API من تبويب الحالة لتتبع السرعة</string>
+
+    <!-- Channels -->
+    <string name="channels_title">قائمة القنوات</string>
+    <string name="channels_total_format">إجمالي القنوات: %1$s</string>
+    <string name="channels_active_paused_format">%1$s نشطة • %2$s موقوفة</string>
+    <string name="channels_search_hint">بحث بالاسم أو معرّف القناة…</string>
+    <string name="channels_export_json">تصدير JSON</string>
+    <string name="channels_export_csv">تصدير CSV</string>
+    <string name="channels_empty_title">قائمة القنوات فارغة</string>
+    <string name="channels_empty_body">انتقل إلى صفحة رفع الملفات لإضافة قنوات بصيغة JSON أو CSV دون تكرار.</string>
+    <string name="channel_pause">إيقاف مؤقت</string>
+    <string name="channel_resume">استئناف</string>
+    <string name="channel_delete">حذف القناة</string>
+    <string name="channel_delete_confirm_title">حذف القناة؟</string>
+    <string name="channel_delete_confirm_body">سيتم حذف القناة «%1$s» من قائمة المراقبة. تبقى الفيديوهات المسجلة مسبقاً في سجل منع التكرار.</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm_delete">حذف</string>
+    <string name="channel_baseline_ready">تم التهيئة</string>
+    <string name="channel_baseline_pending">بانتظار أول فحص</string>
+    <string name="channels_load_more">عرض المزيد (%1$d متبقية)</string>
+    <string name="export_success">تم تصدير %1$s قناة بنجاح</string>
+    <string name="export_failed">تعذّر التصدير: %1$s</string>
+    <string name="channel_paused_badge">موقوفة</string>
+    <string name="channels_restoring_title">جارٍ استعادة القنوات المدمجة…</string>
+    <string name="restore_bundled_channels_button">استعادة القنوات المدمجة (20,652)</string>
+
+    <!-- Upload -->
+    <string name="upload_title">رفع ملفات القنوات</string>
+    <string name="upload_subtitle">استيراد ملف أو عدة ملفات JSON أو CSV مع منع التكرار النهائي</string>
+    <string name="upload_pick_button">اختيار ملفات JSON أو CSV</string>
+    <string name="upload_in_progress">جارٍ قراءة الملفات واستيراد القنوات…</string>
+    <string name="upload_progress_detail">%1$s • تمت معالجة %2$d سجل</string>
+    <string name="upload_report_title">تقرير آخر عملية رفع</string>
+    <string name="upload_added">قنوات جديدة</string>
+    <string name="upload_updated">موجودة ومُحدّثة</string>
+    <string name="upload_rejected">مرفوضة</string>
+    <string name="upload_reasons_title">أسباب الرفض:</string>
+    <string name="upload_history_title">سجل الرفعات السابقة</string>
+    <string name="upload_formats_title">الصيغ والحقول المدعومة</string>
+    <string name="upload_formats_body">• ملفات JSON: مصفوفة قنوات بحقول مثل id أو channelId وname وsubs وvideos وcountry وjoined وdesc.\n• ملفات CSV/TXT: فواصل تلقائية (، أو ؛ أو Tab) مع دعم UTF-8 BOM وصيغ مثل channelId;channelName;channelSubscriberCount;channelVideoCount;channelCountry;channelJoinedAt.\n• المفتاح الأساسي هو channel_id لمنع أي تكرار نهائياً.</string>
+    <string name="upload_error_title">تعذّرت قراءة الملف</string>
+    <string name="upload_no_history">لا توجد عمليات رفع بعد</string>
+
+    <!-- Status -->
+    <string name="status_title">حالة المراقبة</string>
+    <string name="status_subtitle">إحصاءات الرصد المجاني وحصة YouTube Data API</string>
+    <string name="status_total_channels">إجمالي القنوات</string>
+    <string name="status_active_channels">نشطة</string>
+    <string name="status_paused_channels">موقوفة</string>
+    <string name="status_checked_today">فُحصت اليوم</string>
+    <string name="status_new_today">فيديوهات جديدة اليوم</string>
+    <string name="status_last_check">آخر فحص</string>
+    <string name="status_never">لم يتم بعد</string>
+    <string name="status_rss_health">المراقبة عبر RSS</string>
+    <string name="status_rss_active">تعمل مجاناً دون مفتاح API</string>
+    <string name="status_api_quota_title">حصة YouTube Data API v3 اليومية</string>
+    <string name="status_api_quota_usage">%1$s / %2$s وحدة</string>
+    <string name="status_api_quota_note">يُستخدم videos.list فقط (50 فيديو/طلب) ولا يتم استدعاء search.list إطلاقاً.</string>
+    <string name="status_api_paused_warning">تم إيقاف تحديث إحصائيات المشاهدات مؤقتاً للاقتراب من الحد اليومي، مع استمرار الرصد المجاني عبر RSS دون انقطاع.</string>
+    <string name="status_api_key_ready">مفتاح YouTube API مفعّل وجاهز</string>
+    <string name="status_api_key_ready_custom">مفعّل عبر المفتاح المحفوظ على الهاتف</string>
+    <string name="status_api_key_ready_build">مفعّل عبر ملف .env / إعدادات البناء</string>
+    <string name="status_api_key_missing">مفتاح YOUTUBE_API_KEY غير مضاف</string>
+    <string name="status_api_key_missing_body">عند تصدير التطبيق إلى Android Studio لا تُصدّر أسرار AI Studio تلقائياً. الصق مفتاح YouTube Data API v3 هنا أو أضفه في ملف .env بالمجلد الرئيسي.</string>
+    <string name="status_api_key_input_label">مفتاح YouTube Data API v3</string>
+    <string name="status_api_key_input_placeholder">AIza...</string>
+    <string name="status_api_key_show">إظهار المفتاح</string>
+    <string name="status_api_key_hide">إخفاء المفتاح</string>
+    <string name="status_api_key_save_test">حفظ واختبار المفتاح</string>
+    <string name="status_api_key_testing">جارٍ الاختبار…</string>
+    <string name="status_api_key_clear">حذف</string>
+    <string name="status_api_key_android_hint">في حال تقييد المفتاح لتطبيقات Android في Google Cloud، استخدم بيانات هذا التطبيق:</string>
+    <string name="status_actions_title">تشغيل يدوي</string>
+    <string name="status_action_poll">فحص جميع القنوات الآن</string>
+    <string name="status_action_stats">تحديث إحصائيات الفيديوهات</string>
+    <string name="status_action_cleanup">حذف الفيديوهات الأقدم من 6 ساعات</string>
+    <string name="status_benchmark_title">قياس آخر عملية فحص RSS</string>
+    <string name="status_benchmark_metrics">المدة: %1$s • السرعة: %2$s طلب/ث • استجابات 304: %3$s • فشل: %4$s • جديد: %5$s</string>
+    <string name="status_scale_note">ملاحظة تشغيلية: يفحص المحرك جميع القنوات النشطة بالتوازي (30 اتصال متزامن)، مهل 5 ثوانٍ، طلبات مشروطة 304 مع ETag/Last-Modified، تحليل تدفقي يتوقف عند أول فيديو معروف، وكتابة جماعية في معاملة SQLite واحدة.</string>
+    <string name="status_polling_busy">جارٍ تنفيذ الدفعة…</string>
+    <string name="status_seen_videos_count">معرّفات محمية من التكرار: %1$s</string>
+    <string name="status_videos_live_count">فيديوهات ضمن نافذة 6 ساعات: %1$s</string>
+    <string name="status_initialized_progress">القنوات المهيّأة عبر RSS: %1$s / %2$s</string>
+    <string name="status_rss_error_alert">أخطاء آخر دفعة (%1$d): %2$s</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">فيديوهات القنوات الجديدة</string>
+    <string name="notif_channel_desc">تنبيه فوري عند رصد فيديو جديد على إحدى القنوات المراقبة</string>
+    <string name="notif_permission_title">تفعيل إشعارات الفيديوهات الجديدة</string>
+    <string name="notif_permission_body">اسمح بالإشعارات لتصلك تنبيهات فورية باسم القناة والعنوان والصورة وعدد المشتركين.</string>
+    <string name="notif_permission_allow">تفعيل</string>
+    <string name="notif_new_video_subs">المشتركون: %1$s</string>
+    <string name="notif_new_video_time">وقت النشر: %1$s</string>
+
+    <!-- Breakout Small-Channel Alarm -->
+    <string name="breakout_channel_name">إنذار القنوات الصغيرة المنفجرة</string>
+    <string name="breakout_channel_desc">إنذار صوتي قوي مع اهتزاز عند رصد فيديو قوي جداً من قناة لا تتجاوز 5,000 مشترك</string>
+    <string name="breakout_notif_title">إنذار اختراق! قناة صغيرة (%1$s مشترك)</string>
+    <string name="breakout_badge">اختراق!</string>
+    <string name="breakout_dialog_title">إنذار اختراق قوي!</string>
+    <string name="breakout_dialog_subtitle">قناة صغيرة لا تتجاوز 5,000 مشترك حققت فيديو قوي جداً</string>
+    <string name="breakout_open_now">مشاهدة الآن</string>
+    <string name="breakout_dismiss">إسكات الإنذار</string>
+    <string name="breakout_settings_title">إنذار القنوات الصغيرة (≤ 5,000 مشترك)</string>
+    <string name="breakout_settings_body">يطلق إنذاراً صوتياً قوياً واهتزازاً فورياً عند رصد فيديو يحقق ≥ 300 مشاهدة/ساعة أو ≥ 1,500 مشاهدة (أو 1.5× من المشتركين) من قناة لا تتجاوز 5,000 مشترك.</string>
+    <string name="breakout_test_button">تجربة الإنذار الصوتي الآن</string>
+    <string name="breakout_test_sample_title">اختبار إنذار الاختراق للقنوات الصغيرة</string>
+    <string name="breakout_open_alarms">عرض في الإنذارات</string>
+    <string name="alarms_screen_title">إنذارات القنوات الصغيرة</string>
+    <string name="alarms_screen_subtitle">فيديوهات القنوات ≤ 5,000 مشترك التي أطلقت الإنذار</string>
+    <string name="alarms_status_enabled">الإنذار الصوتي مفعّل</string>
+    <string name="alarms_status_disabled">الإنذار الصوتي موقوف</string>
+    <string name="alarms_test_short">تجربة الإنذار</string>
+    <string name="alarms_silence_now">إسكات الصوت</string>
+    <string name="alarms_clear_history">مسح السجل</string>
+    <string name="alarms_clear_confirm_title">مسح سجل الإنذارات؟</string>
+    <string name="alarms_clear_confirm_body">سيتم حذف قائمة الإنذارات المحفوظة هنا فقط، مع استمرار رصد الفيديوهات الجديدة.</string>
+    <string name="alarms_count_format">الفيديوهات المرصودة بالإنذار: %1$d</string>
+    <string name="alarms_live_badge">نشط &lt; 6 س</string>
+    <string name="alarms_archived_badge">مؤرشف</string>
+    <string name="alarms_alerted_at_format">تم الإنذار: %1$s</string>
+    <string name="alarms_remove_entry">إزالة من الإنذارات</string>
+    <string name="alarms_empty_title">لا توجد فيديوهات إنذار حتى الآن</string>
+    <string name="alarms_empty_body">عندما تنشر قناة صغيرة (≤ 5,000 مشترك) فيديو يحقق انتشاراً قوياً (≥ 300 مشاهدة/ساعة أو ≥ 1,500 مشاهدة أو 1.5× من المشتركين)، سيظهر هنا فوراً ويُطلق الإنذار الصوتي دون إزعاجك في الشاشة الرئيسية.</string>
+
+    <!-- Great Alarm (< 5,000 subs & > 5,000 views/hr) -->
+    <string name="great_alarm_channel_name">الإنذار العظيم</string>
+    <string name="great_alarm_channel_desc">إنذار عاجل عند نشر قناة أقل من 5,000 مشترك فيديو تتجاوز سرعته 5,000 مشاهدة في الساعة</string>
+    <string name="great_alarm_notif_title">الإنذار العظيم! قناة (%1$s مشترك) تتجاوز 5K/ساعة</string>
+    <string name="great_alarm_badge">الإنذار العظيم!</string>
+    <string name="great_alarm_dialog_title">الإنذار العظيم!</string>
+    <string name="great_alarm_dialog_subtitle">قناة أقل من 5,000 مشترك نشرت فيديو تتجاوز سرعته 5,000 مشاهدة في الساعة</string>
+    <string name="great_alarm_open_tab">عرض في الإنذار العظيم</string>
+    <string name="great_alarm_screen_title">الإنذار العظيم</string>
+    <string name="great_alarm_screen_subtitle">أقل من 5,000 مشترك • &gt; 5,000/ساعة • حذف تلقائي بعد 6 ساعات</string>
+    <string name="great_alarm_status_enabled">الإنذار العظيم مفعّل</string>
+    <string name="great_alarm_status_disabled">الإنذار العظيم موقوف</string>
+    <string name="great_alarm_rule_subs">&lt; 5,000 مشترك</string>
+    <string name="great_alarm_rule_velocity">&gt; 5,000 مشاهدة/ساعة</string>
+    <string name="great_alarm_body">يعمل تلقائياً ويُطلق الإنذار فوراً عندما تنشر أي قناة يقل عدد مشتركيها عن 5,000 مشترك فيديو تتجاوز سرعته 5,000 مشاهدة في الساعة (يُحذف تلقائياً بعد 6 ساعات).</string>
+    <string name="great_alarm_count_format">الفيديوهات المرصودة بالإنذار العظيم: %1$d</string>
+    <string name="great_alarm_test_short">تجربة الإنذار العظيم</string>
+    <string name="great_alarm_test_sample_title">اختبار الإنذار العظيم • قناة أقل من 5 آلاف مشترك بسرعة تفوق 5 آلاف/ساعة</string>
+    <string name="great_alarm_empty_title">لا توجد حالات للإنذار العظيم حتى الآن</string>
+    <string name="great_alarm_empty_body">سيظهر هنا فقط كل فيديو منشور خلال آخر 6 ساعات من قناة أقل من 5,000 مشترك وتتجاوز سرعته 5,000 مشاهدة/ساعة، ويُحذف تلقائياً بعد مرور 6 ساعات.</string>
+
+    <!-- TikTok Presence Check (Alarms Only) -->
+    <string name="tiktok_prob_badge">تطابق تيك توك %1$d%%</string>
+    <string name="tiktok_zero_badge">0%% • فحص حي</string>
+    <string name="tiktok_handle_only_badge">حساب مرتبط • 0%%</string>
+    <string name="tiktok_checking_badge">جاري التحقق في تيك توك…</string>
+    <string name="tiktok_check_action">فحص تيك توك</string>
+    <string name="tiktok_retry_badge">تعذّر الفحص • إعادة</string>
+    <string name="tiktok_dialog_title">أداة البحث والتحقق على تيك توك</string>
+    <string name="tiktok_dialog_prob_label">نسبة التطابق المُتحقق منها</string>
+    <string name="tiktok_dialog_unchecked">يتم الآن فتح البحث المباشر داخل تيك توك لاستخراج الفيديوهات ومطابقة النص والصورة المصغرة والمدة.</string>
+    <string name="tiktok_dialog_match_title">أقرب مطابقة:</string>
+    <string name="tiktok_dialog_open_match">فتح في تيك توك</string>
+    <string name="tiktok_dialog_search_tiktok">بحث في تيك توك</string>
+    <string name="tiktok_dialog_recheck">إعادة الفحص</string>
+    <string name="tiktok_dialog_close">إغلاق</string>
+    <string name="tiktok_scanner_found_links">روابط فيديو مرصودة بالماسح الحي: %1$d</string>
+    <string name="tiktok_scanner_scan_now">فحص النتائج الآن</string>
+    <string name="tiktok_tab_search">تيك توك</string>
+    <string name="tiktok_tab_profile">الحساب</string>
+    <string name="tiktok_tab_google">Google</string>
+</resources>
