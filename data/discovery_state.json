@@ -1,8 +1,32 @@
 {
-  "keyword_index": 0,
-  "country_index": 0,
-  "last_run_date": null,
-  "runs_count": 0,
-  "total_discovered_lifetime": 0,
-  "last_run_summary": {}
+  "keyword_index": 14,
+  "country_index": 3,
+  "last_run_date": "2027-01-01",
+  "runs_count": 1,
+  "total_discovered_lifetime": 293,
+  "last_run_summary": {
+    "date_utc": "2027-01-01T14:28:13Z",
+    "dry_run": false,
+    "quota_limit": 9000,
+    "quota_used": 8785,
+    "search_calls": 80,
+    "channels_calls": 16,
+    "playlist_calls": 769,
+    "stopped_reason": "completed",
+    "raw_video_hits": 3971,
+    "unique_candidates": 788,
+    "duplicates_discarded": 3183,
+    "verified_checked": 769,
+    "rejected_total": 495,
+    "rejected_reasons": {
+      "not_predominantly_arabic": 230,
+      "below_50pct_religious_titles": 238,
+      "excluded_channel_title": 19,
+      "non_islamic_or_excluded_content": 2,
+      "too_few_public_videos": 6
+    },
+    "net_new_added": 293,
+    "next_keyword_index": 14,
+    "next_country_index": 3
+  }
 }
